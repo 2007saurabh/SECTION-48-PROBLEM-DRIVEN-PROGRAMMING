@@ -1,0 +1,44 @@
+name: Validate assignment submission
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate submission
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out trusted base revision
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Fetch pull request head without checking out its files
+        env:
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+          EXPECTED_HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          git fetch --no-tags origin "+refs/pull/${PR_NUMBER}/head:refs/remotes/origin/pr/${PR_NUMBER}"
+          actual_head="$(git rev-parse "refs/remotes/origin/pr/${PR_NUMBER}")"
+          if [ "$actual_head" != "$EXPECTED_HEAD" ]; then
+            echo "::error::The pull request changed while validation was starting. Push again to rerun validation."
+            exit 1
+          fi
+
+      - name: Validate student and changed paths
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+        run: >-
+          python3 scripts/validate_submission.py
+          --base "$BASE_SHA"
+          --head "$HEAD_SHA"
+          --author "$PR_AUTHOR"
