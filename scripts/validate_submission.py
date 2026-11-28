@@ -6,7 +6,8 @@ import csv
 import re
 import subprocess
 import sys
-from pathlib import PurePosixPath
+from datetime import date
+from pathlib import Path, PurePosixPath
 
 ROOT = PurePosixPath("Students")
 STUDENT_FIELDS = ("student_name", "github_username", "folder")
@@ -44,7 +45,8 @@ def load_students():
     students = {}
     folders = set()
     for line_number, row in enumerate(
-        read_csv(__file_path("config/students.csv"), STUDENT_FIELDS), start=2
+        read_csv(Path(__file__).resolve().parents[1] / "config/students.csv", STUDENT_FIELDS),
+        start=2,
     ):
         name, username, folder = (row[field] for field in STUDENT_FIELDS)
         if not name and not username:
@@ -85,9 +87,10 @@ def load_students():
 
 
 def load_assignments():
-    assignments = set()
+    assignments = {}
     for line_number, row in enumerate(
-        read_csv(__file_path("config/assignments.csv"), ASSIGNMENT_FIELDS), start=2
+        read_csv(Path(__file__).resolve().parents[1] / "config/assignments.csv", ASSIGNMENT_FIELDS),
+        start=2,
     ):
         assignment_id, title, deadline = (row[field] for field in ASSIGNMENT_FIELDS)
         if not assignment_id or not title or not SAFE_ID.fullmatch(assignment_id):
@@ -99,11 +102,9 @@ def load_assignments():
             raise ValidationError(
                 f"config/assignments.csv:{line_number}: duplicate assignment ID {assignment_id!r}."
             )
-        assignments.add(key)
+        assignments[key] = assignment_id
         if deadline:
             try:
-                from datetime import date
-
                 if date.fromisoformat(deadline).isoformat() != deadline:
                     raise ValueError
             except ValueError as error:
@@ -111,12 +112,6 @@ def load_assignments():
                     f"config/assignments.csv:{line_number}: deadline must use YYYY-MM-DD."
                 ) from error
     return assignments
-
-
-def __file_path(relative_path):
-    from pathlib import Path
-
-    return Path(__file__).resolve().parents[1] / relative_path
 
 
 def changed_paths(base, head):
@@ -154,10 +149,44 @@ def validate_path(path, registered_folder, assignments):
         raise ValidationError(
             f"{path}: submit files only under Students/{registered_folder}/<assignment-id>/."
         )
-    if parts[2].casefold() not in assignments:
+    assignment_id = assignments.get(parts[2].casefold())
+    if assignment_id is None:
         raise ValidationError(
             f"{path}: {parts[2]!r} is not an assignment ID in config/assignments.csv."
         )
+    if parts[2] != assignment_id:
+        raise ValidationError(
+            f"{path}: use the exact assignment ID {assignment_id!r} from config/assignments.csv."
+        )
+    if parts[-1] == ".gitkeep":
+        raise ValidationError(f"{path}: folder markers are not assignment files.")
+
+
+def validate_file(head, path):
+    try:
+        result = subprocess.run(
+            ["git", "ls-tree", "-z", head, "--", path],
+            check=True,
+            capture_output=True,
+        )
+    except subprocess.CalledProcessError as error:
+        detail = error.stderr.decode("utf-8", errors="replace").strip()
+        raise ValidationError(f"Could not inspect submitted file {path}: {detail}") from error
+    entries = [entry for entry in result.stdout.split(b"\0") if entry]
+    if len(entries) != 1 or b"\t" not in entries[0]:
+        raise ValidationError(f"{path}: the submission must contain a regular file.")
+    metadata, returned_path = entries[0].split(b"\t", 1)
+    mode, kind, object_id = metadata.decode("ascii").split()
+    if returned_path.decode("utf-8", errors="surrogateescape") != path or kind != "blob" or mode not in ("100644", "100755"):
+        raise ValidationError(f"{path}: only regular files are accepted.")
+    size = subprocess.run(
+        ["git", "cat-file", "-s", object_id],
+        check=True,
+        capture_output=True,
+        text=True,
+    ).stdout.strip()
+    if size == "0":
+        raise ValidationError(f"{path}: empty files are not valid assignment submissions.")
 
 
 def validate(base, head, author):
@@ -175,16 +204,13 @@ def validate(base, head, author):
     changes = changed_paths(base, head)
     if not changes:
         raise ValidationError("No assignment files were changed in this pull request.")
-    valid_file_count = 0
     for status, path in changes:
         if status not in ("A", "M"):
             raise ValidationError(
                 f"{path}: only added or modified files are allowed; deletions and renames are not accepted."
             )
         validate_path(path, folder, assignments)
-        valid_file_count += 1
-    if not valid_file_count:
-        raise ValidationError("No assignment files were submitted.")
+        validate_file(head, path)
 
 
 def main():

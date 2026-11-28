@@ -57,7 +57,7 @@ Invite students through **Settings → Collaborators** (or the organization’s 
 
 ## Automation and safety
 
-- `validate-pr.yml` runs for pull requests targeting `main`. It loads the validator from the PR's base commit and inspects changed Git paths; student files are never executed.
+- `validate-pr.yml` runs for pull requests targeting `main` using `pull_request_target`, so the workflow and validator come from the trusted base revision. It fetches the PR ref only to inspect changed Git paths; student files are never checked out or executed. Keep this workflow limited to trusted validation steps.
 - `update-tracker.yml` runs for changes to student files or either CSV on `main`, and can also be started manually. It scans committed files and only commits the tracker if its generated content changed.
 - The validation workflow grants only `contents: read`; the tracker workflow needs `contents: write`. Tracker-only commits do not match its path filters, so they do not start a tracker loop.
 - The tracker is based on merged files present on `main`, not on pull request state. Configure branch protection and required checks separately; repository permissions remain the ultimate security boundary.

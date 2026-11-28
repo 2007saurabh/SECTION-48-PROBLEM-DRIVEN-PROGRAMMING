@@ -2,6 +2,7 @@
 """Generate the Markdown tracker from student files committed on the current branch."""
 
 import csv
+import html
 import re
 import subprocess
 from datetime import date
@@ -119,7 +120,7 @@ def submitted_date(folder, assignment_id, files):
 
 
 def markdown_cell(value):
-    return value.replace("&", "&amp;").replace("|", "&#124;").replace("\r", " ").replace("\n", " ")
+    return html.escape(value.replace("\r", " ").replace("\n", " "), quote=False).replace("|", "&#124;")
 
 
 def generate():
@@ -144,6 +145,7 @@ def generate():
                 and not Path(path).name == ".gitkeep"
                 and (ROOT / path).is_file()
                 and not (ROOT / path).is_symlink()
+                and (ROOT / path).stat().st_size > 0
             ]
             if not files:
                 student_statuses.append(("Pending", None))
