@@ -8,7 +8,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 - **Total pending assignments:** 132
 - **Overall submission percentage:** 0.0%
 
-| Student Name | GitHub Username | Assignment-01<br>Assignment-01 | Assignment-02<br>Assignment-02 | Assignment-03<br>Assignment-03 |
+| Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
 | Akshat Bhardwaj | akshatbhhardwaj122-netizen | Pending | Pending | Pending |
 | Shubham Puri | Shubh_6080 | Pending | Pending | Pending |

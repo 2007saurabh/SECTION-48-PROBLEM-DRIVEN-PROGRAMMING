@@ -38,6 +38,8 @@ The registered GitHub username must match the pull request author's GitHub accou
 
 Edit [`config/assignments.csv`](config/assignments.csv) to add, change, or remove assignments. Keep assignment IDs unique and use IDs that are safe as folder names, such as `Assignment-04`. Put deadlines in `YYYY-MM-DD` format (UTC calendar date); leave a deadline blank until it is set. Assignment IDs, titles, and deadlines are read from this CSV, not hardcoded in the scripts.
 
+The current student-facing assignment requirements are documented in [`ASSIGNMENTS.md`](ASSIGNMENTS.md). Update that file when changing the work students are expected to submit.
+
 ### Invite students and review submissions
 
 Invite students through **Settings → Collaborators** (or the organization’s access controls). Confirm that the repository is private and that each student has access. Review the **Validate submission** check and the pull request diff before merging. The check does not assess correctness, originality, or compile/run student work; do that review separately. Do not merge a failed check.
