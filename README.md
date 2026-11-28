@@ -1,2 +1,63 @@
-# SECTION-48-PROBLEM-DRIVEN-PROGRAMMING
-PDP
+# PDP Section 48 — Assignment Management System
+
+Private GitHub repository for Section 48 students to submit programming assignments by pull request. GitHub Actions checks submissions without running student code and updates [the submission tracker](SUBMISSION_TRACKER.md) from files merged into `main`.
+
+## For students
+
+1. Accept the repository invitation and check that your GitHub username and assigned folder are registered by your teacher. You need repository access to see this private repository.
+2. Clone the repository and create a branch. Replace `YOUR-USERNAME` with your GitHub username:
+
+   ```sh
+   git clone https://github.com/OG-SCARCE/SECTION-48-PROBLEM-DRIVEN-PROGRAMMING.git
+   cd SECTION-48-PROBLEM-DRIVEN-PROGRAMMING
+   git switch -c YOUR-USERNAME/Assignment-01
+   ```
+
+3. Put your work inside your registered folder and the assignment folder, for example `Students/your-folder/Assignment-01/solution.java`. You may include source code, PDFs, and other assignment-related files. Do not edit another student's folder or the configuration files.
+4. Add, commit, and push your work:
+
+   ```sh
+   git add Students/your-folder/Assignment-01
+   git commit -m "Submit Assignment-01"
+   git push -u origin YOUR-USERNAME/Assignment-01
+   ```
+
+5. On GitHub, open a pull request from your branch to `main`. Use the [pull request template](.github/PULL_REQUEST_TEMPLATE.md), then wait for the **Validate submission** check.
+6. If validation fails, open the failed check for its explanation. Correct the folder, assignment ID, or files on the same branch, commit, and push again. The check validates paths and registration only; it does not compile or execute your files.
+7. A submission counts only after the teacher reviews and merges the pull request. Open, closed, and rejected pull requests do not count.
+
+## For teachers and repository administrators
+
+### Register students
+
+Edit [`config/students.csv`](config/students.csv). It contains 44 rows with unique preassigned folder names (`student-01` through `student-44`); student names and GitHub usernames are intentionally blank. Fill both fields for each student, keeping each username and folder unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. Never share student information outside this private repository.
+
+The registered GitHub username must match the pull request author's GitHub account. Folder names are not usernames and can be changed to your preferred naming convention, provided the CSV and directory agree.
+
+### Configure assignments and deadlines
+
+Edit [`config/assignments.csv`](config/assignments.csv) to add, change, or remove assignments. Keep assignment IDs unique and use IDs that are safe as folder names, such as `Assignment-04`. Put deadlines in `YYYY-MM-DD` format (UTC calendar date); leave a deadline blank until it is set. Assignment IDs, titles, and deadlines are read from this CSV, not hardcoded in the scripts.
+
+### Invite students and review submissions
+
+Invite students through **Settings → Collaborators** (or the organization’s access controls). Confirm that the repository is private and that each student has access. Review the **Validate submission** check and the pull request diff before merging. The check does not assess correctness, originality, or compile/run student work; do that review separately. Do not merge a failed check.
+
+### Monitor submissions
+
+[`SUBMISSION_TRACKER.md`](SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`. It reports each student's status and submission date, including late submissions, plus overall totals. Submitted and Late both count as submitted in the totals. A submission date is the date the assignment's first tracked file was added to the first-parent history of `main`; the tracker only scans files present on `main`.
+
+## GitHub settings to configure manually
+
+- Keep the repository **Private** and invite only intended students and staff.
+- Protect `main`: require pull requests, require the **Validate submission** status check, and consider requiring teacher approval and dismissing stale approvals. Disallow force pushes and deletion. Decide deliberately whether administrators may bypass these rules.
+- Under **Settings → Actions → General → Workflow permissions**, allow the repository `GITHUB_TOKEN` to read and write contents so the tracker workflow can commit its generated file. The validation workflow itself only has read access.
+- Ensure Actions are enabled and students can open pull requests under your repository/organization policies.
+
+**Important permission limitation:** GitHub repository access is not folder-specific. Anyone with write access can generally modify any branch and propose changes to any student's folder; this validator checks pull-request paths but does not prevent direct pushes, other branches, or bypasses of repository permissions and branch protection. The safest practical arrangement is to give students read-only access and permit private forks/pull requests if your GitHub plan and organization policy support that workflow, while keeping write access with teachers. Test private-fork pull requests and Actions permissions before relying on them. If students must have write access to this repository, protect `main` and review all proposed changes, but recognize that this still is not per-folder access control.
+
+## Automation and safety
+
+- `validate-pr.yml` runs for pull requests targeting `main` using `pull_request_target`, so the workflow and validator come from the trusted base revision. It fetches the PR ref only to inspect changed Git paths; student files are never checked out or executed. Keep this workflow limited to trusted validation steps.
+- `update-tracker.yml` runs for changes to student files or either CSV on `main`, and can also be started manually. It scans committed files and only commits the tracker if its generated content changed.
+- The validation workflow grants only `contents: read`; the tracker workflow needs `contents: write`. Tracker-only commits do not match its path filters, so they do not start a tracker loop.
+- The tracker is based on merged files present on `main`, not on pull request state. Configure branch protection and required checks separately; repository permissions remain the ultimate security boundary.
