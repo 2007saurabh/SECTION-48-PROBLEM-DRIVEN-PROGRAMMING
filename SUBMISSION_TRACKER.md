@@ -10,36 +10,36 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 | Student Name | GitHub Username | Assignment-01<br>Assignment-01 | Assignment-02<br>Assignment-02 | Assignment-03<br>Assignment-03 |
 | --- | --- | --- | --- | --- |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
+| Akshat Bhardwaj | akshatbhhardwaj122-netizen | Pending | Pending | Pending |
+| Shubham Puri | Shubh_6080 | Pending | Pending | Pending |
+| Aditi Tewari | NyxSkye | Pending | Pending | Pending |
+| Aashish Kishor | Aashishkishor | Pending | Pending | Pending |
+| MUSTEHSAN NAWAZ | nawaz860 | Pending | Pending | Pending |
+| Kritagya Shrinet | ksXcoder | Pending | Pending | Pending |
+| Swati Tiwari | SwatiTiwari-1 | Pending | Pending | Pending |
+| Saurabh Yadav | 2007saurabh | Pending | Pending | Pending |
+| Mohd Atif | atif8969 | Pending | Pending | Pending |
+| Harsh Verma | Hack44 | Pending | Pending | Pending |
+| Saad Mohammad | SaadM393 | Pending | Pending | Pending |
+| Abhinav Yadav | Abhinav-03y | Pending | Pending | Pending |
+| Anuj Singh | udanuj07 | Pending | Pending | Pending |
+| Ujjwal Kumar | Ujjwal-kumar-85 | Pending | Pending | Pending |
+| Ranvijay Kumar | ranvijay069 | Pending | Pending | Pending |
+| Arman Alam | Armaan-1i | Pending | Pending | Pending |
+| Arnav Yadav | arnav381 | Pending | Pending | Pending |
+| Prince Kumar | Programmer-Prince-Data | Pending | Pending | Pending |
+| Piyush Kumar Gautam | piyush7gautam | Pending | Pending | Pending |
+| Sanad Shakya | Sanad-shakya | Pending | Pending | Pending |
+| Aman Patel | OG-SCARCE | Pending | Pending | Pending |
+| Piyush Sharma | piyush-4-10 | Pending | Pending | Pending |
+| Rajan Kumar Yadav | Rajanku890 | Pending | Pending | Pending |
+| Pragati Rungta | Pragati-Rungta | Pending | Pending | Pending |
+| Aman Prajapati | alphred-x | Pending | Pending | Pending |
+| Shamik Shoeb | Shamik-DedSec | Pending | Pending | Pending |
+| Sumit Shukla | Sumit261codes | Pending | Pending | Pending |
+| Sahil Kumar Jha | sahiljha18 | Pending | Pending | Pending |
+| Tanmay Rajput | tanmay132007 | Pending | Pending | Pending |
+| Shivam Kashyap | kshivam193 | Pending | Pending | Pending |
 | — | — | Pending | Pending | Pending |
 | — | — | Pending | Pending | Pending |
 | — | — | Pending | Pending | Pending |
