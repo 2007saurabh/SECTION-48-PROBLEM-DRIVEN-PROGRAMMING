@@ -8,7 +8,8 @@ import subprocess
 from datetime import date
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
+ADMIN = ROOT / "Admin"
 STUDENT_FIELDS = ("student_name", "github_username", "folder")
 ASSIGNMENT_FIELDS = ("assignment_id", "assignment_title", "deadline")
 SAFE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*\Z")
@@ -33,25 +34,25 @@ def load_students():
     usernames = set()
     folders = set()
     for line_number, row in enumerate(
-        read_csv("config/students.csv", STUDENT_FIELDS), start=2
+        read_csv("Admin/config/students.csv", STUDENT_FIELDS), start=2
     ):
         name, username, folder = (row[field] for field in STUDENT_FIELDS)
         if not name and not username:
             if not SAFE_FOLDER.fullmatch(folder):
                 raise ValueError(
-                    f"config/students.csv:{line_number}: invalid folder {folder!r}."
+                    f"Admin/config/students.csv:{line_number}: invalid folder {folder!r}."
                 )
         elif not name or not username or not SAFE_FOLDER.fullmatch(folder):
             raise ValueError(
-                f"config/students.csv:{line_number}: complete student name, username, and folder are required."
+                f"Admin/config/students.csv:{line_number}: complete student name, username, and folder are required."
             )
         if folder.casefold() in folders:
-            raise ValueError(f"config/students.csv:{line_number}: duplicate folder {folder!r}.")
+            raise ValueError(f"Admin/config/students.csv:{line_number}: duplicate folder {folder!r}.")
         folders.add(folder.casefold())
         if username:
             if username.casefold() in usernames:
                 raise ValueError(
-                    f"config/students.csv:{line_number}: duplicate GitHub username {username!r}."
+                    f"Admin/config/students.csv:{line_number}: duplicate GitHub username {username!r}."
                 )
             usernames.add(username.casefold())
         students.append(row)
@@ -62,16 +63,16 @@ def load_assignments():
     assignments = []
     identifiers = set()
     for line_number, row in enumerate(
-        read_csv("config/assignments.csv", ASSIGNMENT_FIELDS), start=2
+        read_csv("Admin/config/assignments.csv", ASSIGNMENT_FIELDS), start=2
     ):
         assignment_id, title, deadline = (row[field] for field in ASSIGNMENT_FIELDS)
         if not assignment_id or not title or not SAFE_ID.fullmatch(assignment_id):
             raise ValueError(
-                f"config/assignments.csv:{line_number}: provide a title and safe assignment ID."
+                f"Admin/config/assignments.csv:{line_number}: provide a title and safe assignment ID."
             )
         if assignment_id.casefold() in identifiers:
             raise ValueError(
-                f"config/assignments.csv:{line_number}: duplicate assignment ID {assignment_id!r}."
+                f"Admin/config/assignments.csv:{line_number}: duplicate assignment ID {assignment_id!r}."
             )
         identifiers.add(assignment_id.casefold())
         due_date = None
@@ -82,7 +83,7 @@ def load_assignments():
                     raise ValueError
             except ValueError as error:
                 raise ValueError(
-                    f"config/assignments.csv:{line_number}: deadline must use YYYY-MM-DD."
+                    f"Admin/config/assignments.csv:{line_number}: deadline must use YYYY-MM-DD."
                 ) from error
         assignments.append({**row, "due_date": due_date})
     return assignments
@@ -127,7 +128,7 @@ def generate():
     students = load_students()
     assignments = load_assignments()
     if not assignments:
-        raise ValueError("config/assignments.csv does not contain any assignments.")
+        raise ValueError("Admin/config/assignments.csv does not contain any assignments.")
 
     statuses = []
     submitted_count = 0
@@ -197,6 +198,6 @@ def generate():
 
 
 if __name__ == "__main__":
-    output = ROOT / "SUBMISSION_TRACKER.md"
+    output = ADMIN / "SUBMISSION_TRACKER.md"
     output.write_text(generate(), encoding="utf-8")
     print(f"Updated {output.relative_to(ROOT)}")

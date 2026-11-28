@@ -4,7 +4,7 @@ Submit your work in the matching assignment folder below. Use source-code files 
 
 - **Student folder:** `Students/abhinav-yadav/`
 - **GitHub username:** `Abhinav-03y`
-- **Detailed assignment brief:** [ASSIGNMENTS.md](../../ASSIGNMENTS.md)
+- **Detailed assignment brief:** [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md)
 
 ## Assignment-01 — CSES (due 2026-11-17)
 
@@ -19,7 +19,7 @@ Use standalone programs that read the problem input and print the answer. In eac
 
 ## Assignment-02 — Graph types (due 2026-11-21)
 
-**Submit 8 source-code files** under `Students/abhinav-yadav/Assignment-02/`, one example for each graph type in the table in [ASSIGNMENTS.md](../../ASSIGNMENTS.md). Use filenames `graph_type_1.<ext>` through `graph_type_8.<ext>` matching table row numbers. Each file must construct or represent a graph with the listed direction, weight, and cycle properties, and include a short comment describing those properties and the example.
+**Submit 8 source-code files** under `Students/abhinav-yadav/Assignment-02/`, one example for each graph type in the table in [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md). Use filenames `graph_type_1.<ext>` through `graph_type_8.<ext>` matching table row numbers. Each file must construct or represent a graph with the listed direction, weight, and cycle properties, and include a short comment describing those properties and the example.
 
 ## Assignment-03 — Graph traversal (due 2026-11-28)
 
@@ -30,4 +30,4 @@ Use standalone programs that read the problem input and print the answer. In eac
 - `gfg_dfs_of_graph.<ext>` — GeeksforGeeks DFS of Graph
 - `gfg_connected_components.<ext>` — GeeksforGeeks Number of Connected Components
 
-Use the required function signature for the platform, or include a standalone driver and input handling. See [ASSIGNMENTS.md](../../ASSIGNMENTS.md) for problem links and details.
+Use the required function signature for the platform, or include a standalone driver and input handling. See [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md) for problem links and details.

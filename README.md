@@ -1,6 +1,8 @@
 # PDP Section 48 — Assignment Management System
 
-Private GitHub repository for Section 48 students to submit programming assignments by pull request. GitHub Actions checks submissions without running student code and updates [the submission tracker](SUBMISSION_TRACKER.md) from files merged into `main`.
+Private GitHub repository for Section 48 students to submit programming assignments by pull request. GitHub Actions checks submissions without running student code and updates the [submission tracker](Admin/SUBMISSION_TRACKER.md) from files merged into `main`.
+
+The repository is organized into three main folders: [`Students/`](Students/) for student work, [`Instructions/`](Instructions/) for assignment details and notices, and [`Admin/`](Admin/) for configuration, scripts, and tracking. GitHub requires `.github/` to remain at the repository root for Actions and templates.
 
 ## For students
 
@@ -13,7 +15,7 @@ Private GitHub repository for Section 48 students to submit programming assignme
    git switch -c YOUR-USERNAME/Assignment-01
    ```
 
-3. Put your work inside your registered folder and the assignment folder, for example `Students/your-folder/Assignment-01/solution.java`. You may include source code, PDFs, and other assignment-related files. Do not edit another student's folder or the configuration files.
+3. Read the guide at `Students/your-folder/README.md`, then put your work inside your registered folder and the assignment folder, for example `Students/your-folder/Assignment-01/solution.java`. You may include source code, PDFs, and other assignment-related files. Do not edit another student's folder or the configuration files.
 4. Add, commit, and push your work:
 
    ```sh
@@ -30,15 +32,15 @@ Private GitHub repository for Section 48 students to submit programming assignme
 
 ### Register students
 
-Edit [`config/students.csv`](config/students.csv). It contains 44 rows with unique preassigned folder names (`student-01` through `student-44`); student names and GitHub usernames are intentionally blank. Fill both fields for each student, keeping each username and folder unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. Never share student information outside this private repository.
+Edit [`Admin/config/students.csv`](Admin/config/students.csv). It contains 44 rows with unique folder names; 30 students are registered and the remaining rows are blank. Fill both fields for each additional student, keeping each username and folder unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. Never share student information outside this private repository.
 
 The registered GitHub username must match the pull request author's GitHub account. Folder names are not usernames and can be changed to your preferred naming convention, provided the CSV and directory agree.
 
 ### Configure assignments and deadlines
 
-Edit [`config/assignments.csv`](config/assignments.csv) to add, change, or remove assignments. Keep assignment IDs unique and use IDs that are safe as folder names, such as `Assignment-04`. Put deadlines in `YYYY-MM-DD` format (UTC calendar date); leave a deadline blank until it is set. Assignment IDs, titles, and deadlines are read from this CSV, not hardcoded in the scripts.
+Edit [`Admin/config/assignments.csv`](Admin/config/assignments.csv) to add, change, or remove assignments. Keep assignment IDs unique and use IDs that are safe as folder names, such as `Assignment-04`. Put deadlines in `YYYY-MM-DD` format (UTC calendar date); leave a deadline blank until it is set. Assignment IDs, titles, and deadlines are read from this CSV, not hardcoded in the scripts.
 
-The current student-facing assignment requirements are documented in [`ASSIGNMENTS.md`](ASSIGNMENTS.md). Update that file when changing the work students are expected to submit.
+The current student-facing assignment requirements are documented in [`Instructions/ASSIGNMENTS.md`](Instructions/ASSIGNMENTS.md). Update that file when changing the work students are expected to submit.
 
 ### Invite students and review submissions
 
@@ -46,7 +48,7 @@ Invite students through **Settings → Collaborators** (or the organization’s 
 
 ### Monitor submissions
 
-[`SUBMISSION_TRACKER.md`](SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`. It reports each student's status and submission date, including late submissions, plus overall totals. Submitted and Late both count as submitted in the totals. A submission date is the date the assignment's first tracked file was added to the first-parent history of `main`; the tracker only scans files present on `main`.
+[`Admin/SUBMISSION_TRACKER.md`](Admin/SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`. It reports each student's status and submission date, including late submissions, plus overall totals. Submitted and Late both count as submitted in the totals. A submission date is the date the assignment's first tracked file was added to the first-parent history of `main`; the tracker only scans files present on `main`.
 
 ## GitHub settings to configure manually
 
@@ -59,7 +61,7 @@ Invite students through **Settings → Collaborators** (or the organization’s 
 
 ## Automation and safety
 
-- `validate-pr.yml` runs for pull requests targeting `main` using `pull_request_target`, so the workflow and validator come from the trusted base revision. It fetches the PR ref only to inspect changed Git paths; student files are never checked out or executed. Keep this workflow limited to trusted validation steps.
-- `update-tracker.yml` runs for changes to student files or either CSV on `main`, and can also be started manually. It scans committed files and only commits the tracker if its generated content changed.
+- `validate-pr.yml` runs `Admin/scripts/validate_submission.py` for pull requests targeting `main` using `pull_request_target`, so the workflow and validator come from the trusted base revision. It fetches the PR ref only to inspect changed Git paths; student files are never checked out or executed. Keep this workflow limited to trusted validation steps.
+- `update-tracker.yml` runs for changes to student files or either CSV in `Admin/config/` on `main`, and can also be started manually. It runs `Admin/scripts/update_tracker.py` and only commits the tracker if its generated content changed.
 - The validation workflow grants only `contents: read`; the tracker workflow needs `contents: write`. Tracker-only commits do not match its path filters, so they do not start a tracker loop.
 - The tracker is based on merged files present on `main`, not on pull request state. Configure branch protection and required checks separately; repository permissions remain the ultimate security boundary.

@@ -10,6 +10,7 @@ from datetime import date
 from pathlib import Path, PurePosixPath
 
 ROOT = PurePosixPath("Students")
+ADMIN = Path(__file__).resolve().parents[1]
 STUDENT_FIELDS = ("student_name", "github_username", "folder")
 ASSIGNMENT_FIELDS = ("assignment_id", "assignment_title", "deadline")
 SAFE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*\Z")
@@ -45,41 +46,41 @@ def load_students():
     students = {}
     folders = set()
     for line_number, row in enumerate(
-        read_csv(Path(__file__).resolve().parents[1] / "config/students.csv", STUDENT_FIELDS),
+        read_csv(ADMIN / "config/students.csv", STUDENT_FIELDS),
         start=2,
     ):
         name, username, folder = (row[field] for field in STUDENT_FIELDS)
         if not name and not username:
             if not SAFE_FOLDER.fullmatch(folder):
                 raise ValidationError(
-                    f"config/students.csv:{line_number}: invalid folder {folder!r}."
+                    f"Admin/config/students.csv:{line_number}: invalid folder {folder!r}."
                 )
             if folder.casefold() in folders:
                 raise ValidationError(
-                    f"config/students.csv:{line_number}: duplicate folder {folder!r}."
+                    f"Admin/config/students.csv:{line_number}: duplicate folder {folder!r}."
                 )
             folders.add(folder.casefold())
             continue
         if not name or not username or not folder:
             raise ValidationError(
-                f"config/students.csv:{line_number}: fill in the name, username, and folder together."
+                f"Admin/config/students.csv:{line_number}: fill in the name, username, and folder together."
             )
         if not SAFE_USERNAME.fullmatch(username):
             raise ValidationError(
-                f"config/students.csv:{line_number}: invalid GitHub username {username!r}."
+                f"Admin/config/students.csv:{line_number}: invalid GitHub username {username!r}."
             )
         if not SAFE_FOLDER.fullmatch(folder):
             raise ValidationError(
-                f"config/students.csv:{line_number}: invalid folder {folder!r}."
+                f"Admin/config/students.csv:{line_number}: invalid folder {folder!r}."
             )
         key = username.casefold()
         if key in students:
             raise ValidationError(
-                f"config/students.csv:{line_number}: duplicate GitHub username {username!r}."
+                f"Admin/config/students.csv:{line_number}: duplicate GitHub username {username!r}."
             )
         if folder.casefold() in folders:
             raise ValidationError(
-                f"config/students.csv:{line_number}: duplicate folder {folder!r}."
+                f"Admin/config/students.csv:{line_number}: duplicate folder {folder!r}."
             )
         students[key] = folder
         folders.add(folder.casefold())
@@ -89,18 +90,18 @@ def load_students():
 def load_assignments():
     assignments = {}
     for line_number, row in enumerate(
-        read_csv(Path(__file__).resolve().parents[1] / "config/assignments.csv", ASSIGNMENT_FIELDS),
+        read_csv(ADMIN / "config/assignments.csv", ASSIGNMENT_FIELDS),
         start=2,
     ):
         assignment_id, title, deadline = (row[field] for field in ASSIGNMENT_FIELDS)
         if not assignment_id or not title or not SAFE_ID.fullmatch(assignment_id):
             raise ValidationError(
-                f"config/assignments.csv:{line_number}: provide a title and a safe assignment ID."
+                f"Admin/config/assignments.csv:{line_number}: provide a title and a safe assignment ID."
             )
         key = assignment_id.casefold()
         if key in assignments:
             raise ValidationError(
-                f"config/assignments.csv:{line_number}: duplicate assignment ID {assignment_id!r}."
+                f"Admin/config/assignments.csv:{line_number}: duplicate assignment ID {assignment_id!r}."
             )
         assignments[key] = assignment_id
         if deadline:
@@ -109,7 +110,7 @@ def load_assignments():
                     raise ValueError
             except ValueError as error:
                 raise ValidationError(
-                    f"config/assignments.csv:{line_number}: deadline must use YYYY-MM-DD."
+                    f"Admin/config/assignments.csv:{line_number}: deadline must use YYYY-MM-DD."
                 ) from error
     return assignments
 
@@ -152,11 +153,11 @@ def validate_path(path, registered_folder, assignments):
     assignment_id = assignments.get(parts[2].casefold())
     if assignment_id is None:
         raise ValidationError(
-            f"{path}: {parts[2]!r} is not an assignment ID in config/assignments.csv."
+            f"{path}: {parts[2]!r} is not an assignment ID in Admin/config/assignments.csv."
         )
     if parts[2] != assignment_id:
         raise ValidationError(
-            f"{path}: use the exact assignment ID {assignment_id!r} from config/assignments.csv."
+            f"{path}: use the exact assignment ID {assignment_id!r} from Admin/config/assignments.csv."
         )
     if parts[-1] == ".gitkeep":
         raise ValidationError(f"{path}: folder markers are not assignment files.")
@@ -196,11 +197,11 @@ def validate(base, head, author):
     folder = students.get(author.casefold())
     if folder is None:
         raise ValidationError(
-            f"GitHub user @{author} is not registered in config/students.csv."
+            f"GitHub user @{author} is not registered in Admin/config/students.csv."
         )
     assignments = load_assignments()
     if not assignments:
-        raise ValidationError("config/assignments.csv does not contain any assignments.")
+        raise ValidationError("Admin/config/assignments.csv does not contain any assignments.")
     changes = changed_paths(base, head)
     if not changes:
         raise ValidationError("No assignment files were changed in this pull request.")
