@@ -2,16 +2,15 @@
 
 Generated automatically from tracked assignment files on `main`. A submission is counted only after its files are merged into this branch.
 
-- **Total students:** 44
+- **Total students:** 43
 - **Total assignments:** 3
 - **Total submitted assignments:** 0
-- **Total pending assignments:** 132
+- **Total pending assignments:** 129
 - **Overall submission percentage:** 0.0%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
 | Akshat Bhardwaj | akshatbhhardwaj122-netizen | Pending | Pending | Pending |
-| Shubham Puri | Shubh_6080 | Pending | Pending | Pending |
 | Aditi Tewari | NyxSkye | Pending | Pending | Pending |
 | Aashish Kishor | Aashishkishor | Pending | Pending | Pending |
 | MUSTEHSAN NAWAZ | nawaz860 | Pending | Pending | Pending |

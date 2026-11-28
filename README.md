@@ -1,12 +1,14 @@
 # PDP Section 48 — Assignment Management System
 
-Private GitHub repository for Section 48 students to submit programming assignments by pull request. GitHub Actions checks submissions without running student code and updates the [submission tracker](Admin/SUBMISSION_TRACKER.md) from files merged into `main`.
+GitHub repository for Section 48 students to submit programming assignments by pull request. GitHub Actions checks submissions without running student code and updates the [submission tracker](Admin/SUBMISSION_TRACKER.md) from files merged into `main`.
 
 The repository is organized into three main folders: [`Students/`](Students/) for student work, [`Instructions/`](Instructions/) for assignment details and notices, and [`Admin/`](Admin/) for configuration, scripts, and tracking. GitHub requires `.github/` to remain at the repository root for Actions and templates.
 
+See the [step-by-step student and teacher guide (PDF)](Instructions/Student-and-Teacher-Guide.pdf). **This repository is currently public:** anyone can read its files. Even if made private, GitHub cannot restrict students to only their own folders; repository members can read the entire repository.
+
 ## For students
 
-1. Accept the repository invitation and check that your GitHub username and assigned folder are registered by your teacher. You need repository access to see this private repository.
+1. Open the repository and check that your GitHub username and assigned folder are registered by your teacher. If the repository is private, accept the invitation first.
 2. Clone the repository and create a branch. Replace `YOUR-USERNAME` with your GitHub username:
 
    ```sh
@@ -32,7 +34,7 @@ The repository is organized into three main folders: [`Students/`](Students/) fo
 
 ### Register students
 
-Edit [`Admin/config/students.csv`](Admin/config/students.csv). It contains 44 rows with unique folder names; 30 students are registered and the remaining rows are blank. Fill both fields for each additional student, keeping each username and folder unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. Never share student information outside this private repository.
+Edit [`Admin/config/students.csv`](Admin/config/students.csv). It contains 43 rows with unique folder names; 29 students are registered and the remaining rows are blank. Fill both fields for each additional student, keeping each username and folder unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. This repository is currently public, so do not store sensitive information here.
 
 The registered GitHub username must match the pull request author's GitHub account. Folder names are not usernames and can be changed to your preferred naming convention, provided the CSV and directory agree.
 
@@ -44,7 +46,7 @@ The current student-facing assignment requirements are documented in [`Instructi
 
 ### Invite students and review submissions
 
-Invite students through **Settings → Collaborators** (or the organization’s access controls). Confirm that the repository is private and that each student has access. Review the **Validate submission** check and the pull request diff before merging. The check does not assess correctness, originality, or compile/run student work; do that review separately. Do not merge a failed check.
+Invite students through **Settings → Collaborators** (or the organization’s access controls) if needed. Remember that access is repository-wide, not folder-specific. Review the **Validate submission** check and the pull request diff before merging. The check does not assess correctness, originality, or compile/run student work; do that review separately. Do not merge a failed check.
 
 ### Monitor submissions
 
@@ -52,7 +54,7 @@ Invite students through **Settings → Collaborators** (or the organization’s 
 
 ## GitHub settings to configure manually
 
-- Keep the repository **Private** and invite only intended students and staff.
+- Consider making the repository **Private** to restrict access to the repository, while remembering that all repository members can still read every student folder.
 - Protect `main`: require pull requests, require the **Validate submission** status check, and consider requiring teacher approval and dismissing stale approvals. Disallow force pushes and deletion. Decide deliberately whether administrators may bypass these rules.
 - Under **Settings → Actions → General → Workflow permissions**, allow the repository `GITHUB_TOKEN` to read and write contents so the tracker workflow can commit its generated file. The validation workflow itself only has read access.
 - Ensure Actions are enabled and students can open pull requests under your repository/organization policies.

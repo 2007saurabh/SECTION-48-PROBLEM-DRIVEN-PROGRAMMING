@@ -4,6 +4,7 @@ Submit your work in the matching assignment folder below. Use source-code files 
 
 - **Student folder:** `Students/student-38/`
 - **Detailed assignment brief:** [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md)
+- **Step-by-step submission guide:** [Student and teacher guide (PDF)](../../Instructions/Student-and-Teacher-Guide.pdf)
 
 ## Assignment-01 — CSES (due 2026-11-17)
 
