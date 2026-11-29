@@ -40,7 +40,7 @@ The registered GitHub username must match the pull request author's GitHub accou
 
 ### Configure assignments and deadlines
 
-Edit [`Admin/config/assignments.csv`](Admin/config/assignments.csv) to add, change, or remove assignments. Keep assignment IDs unique and use IDs that are safe as folder names, such as `Assignment-04`. Put deadlines in `YYYY-MM-DD` format (UTC calendar date); leave a deadline blank until it is set. Assignment IDs, titles, and deadlines are read from this CSV, not hardcoded in the scripts.
+Edit [`Admin/config/assignments.csv`](Admin/config/assignments.csv) to add, change, or remove assignments. Keep assignment IDs unique and use IDs that are safe as folder names, such as `Assignment-04`. Put deadlines in `YYYY-MM-DD` format (UTC calendar date); leave a deadline blank until it is set. Set `required_files` to the number of files expected for each assignment. Assignment IDs, titles, deadlines, and required file counts are read from this CSV.
 
 The current student-facing assignment requirements are documented in [`Instructions/ASSIGNMENTS.md`](Instructions/ASSIGNMENTS.md). Update that file when changing the work students are expected to submit.
 
@@ -50,7 +50,7 @@ Invite students through **Settings → Collaborators** (or the organization’s 
 
 ### Monitor submissions
 
-[`Admin/SUBMISSION_TRACKER.md`](Admin/SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`, and is also refreshed hourly at the start of each hour (UTC). The workflow commits the tracker only when its generated content differs, so hourly runs that find no changes do not create commits. It reports each student's status and submission date, including late submissions, plus overall totals. Submitted and Late both count as submitted in the totals. A submission date is the date the assignment's first tracked file was added to the first-parent history of `main`; the tracker only scans files present on `main`.
+[`Admin/SUBMISSION_TRACKER.md`](Admin/SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`, and is also refreshed hourly at the start of each hour (UTC). The workflow commits the tracker only when its generated content differs, so hourly runs that find no changes do not create commits. It lists fully registered students and reports each assignment's non-empty file count against the required total and the exact first-file commit timestamp, including timezone. Partial assignments are marked In progress; Submitted and Late both count as completed submissions. Reserved rows without student names and usernames are excluded.
 
 ## GitHub settings to configure manually
 

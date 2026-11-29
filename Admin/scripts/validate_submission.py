@@ -12,7 +12,7 @@ from pathlib import Path, PurePosixPath
 ROOT = PurePosixPath("Students")
 ADMIN = Path(__file__).resolve().parents[1]
 STUDENT_FIELDS = ("student_name", "github_username", "folder")
-ASSIGNMENT_FIELDS = ("assignment_id", "assignment_title", "deadline")
+ASSIGNMENT_FIELDS = ("assignment_id", "assignment_title", "deadline", "required_files")
 SAFE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*\Z")
 SAFE_FOLDER = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 SAFE_USERNAME = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?\Z")
@@ -93,11 +93,21 @@ def load_assignments():
         read_csv(ADMIN / "config/assignments.csv", ASSIGNMENT_FIELDS),
         start=2,
     ):
-        assignment_id, title, deadline = (row[field] for field in ASSIGNMENT_FIELDS)
+        assignment_id, title, deadline, required_files = (
+            row[field] for field in ASSIGNMENT_FIELDS
+        )
         if not assignment_id or not title or not SAFE_ID.fullmatch(assignment_id):
             raise ValidationError(
                 f"Admin/config/assignments.csv:{line_number}: provide a title and a safe assignment ID."
             )
+        try:
+            required_files = int(required_files)
+            if required_files < 1:
+                raise ValueError
+        except ValueError as error:
+            raise ValidationError(
+                f"Admin/config/assignments.csv:{line_number}: required_files must be a positive integer."
+            ) from error
         key = assignment_id.casefold()
         if key in assignments:
             raise ValidationError(
