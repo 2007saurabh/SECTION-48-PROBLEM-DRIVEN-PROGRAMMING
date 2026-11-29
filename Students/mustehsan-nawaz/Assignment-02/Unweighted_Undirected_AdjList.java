@@ -1,0 +1,36 @@
+import java.util.ArrayList;
+import java.util.Scanner;
+
+public class Unweighted_Undirected_AdjList {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        int v = sc.nextInt();
+        int e = sc.nextInt();
+
+        ArrayList<Integer>[] adjList = new ArrayList[v];
+
+        for (int i = 0; i < v; i++) {
+            adjList[i] = new ArrayList<>();
+        }
+
+        for (int i = 0; i < e; i++) {
+            int src = sc.nextInt();
+            int dest = sc.nextInt();
+
+            adjList[src].add(dest);
+            adjList[dest].add(src);
+        }
+
+        for (int i = 0; i < v; i++) {
+            System.out.print(i + " -> ");
+
+            for (int j : adjList[i]) {
+                System.out.print(j + " ");
+            }
+            System.out.println();
+        }
+
+    }
+}
