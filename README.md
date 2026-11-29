@@ -50,7 +50,7 @@ Invite students through **Settings → Collaborators** (or the organization’s 
 
 ### Monitor submissions
 
-[`Admin/SUBMISSION_TRACKER.md`](Admin/SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`. It reports each student's status and submission date, including late submissions, plus overall totals. Submitted and Late both count as submitted in the totals. A submission date is the date the assignment's first tracked file was added to the first-parent history of `main`; the tracker only scans files present on `main`.
+[`Admin/SUBMISSION_TRACKER.md`](Admin/SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`, and is also refreshed hourly at the start of each hour (UTC). The workflow commits the tracker only when its generated content differs, so hourly runs that find no changes do not create commits. It reports each student's status and submission date, including late submissions, plus overall totals. Submitted and Late both count as submitted in the totals. A submission date is the date the assignment's first tracked file was added to the first-parent history of `main`; the tracker only scans files present on `main`.
 
 ## GitHub settings to configure manually
 
@@ -64,6 +64,6 @@ Invite students through **Settings → Collaborators** (or the organization’s 
 ## Automation and safety
 
 - `validate-pr.yml` runs `Admin/scripts/validate_submission.py` for pull requests targeting `main` using `pull_request_target`, so the workflow and validator come from the trusted base revision. It fetches the PR ref only to inspect changed Git paths; student files are never checked out or executed. Keep this workflow limited to trusted validation steps.
-- `update-tracker.yml` runs for changes to student files or either CSV in `Admin/config/` on `main`, and can also be started manually. It runs `Admin/scripts/update_tracker.py` and only commits the tracker if its generated content changed.
+- `update-tracker.yml` runs for changes to student files or either CSV in `Admin/config/` on `main`, runs hourly, and can also be started manually. It runs `Admin/scripts/update_tracker.py` and only commits the tracker if its generated content changed.
 - The validation workflow grants only `contents: read`; the tracker workflow needs `contents: write`. Tracker-only commits do not match its path filters, so they do not start a tracker loop.
 - The tracker is based on merged files present on `main`, not on pull request state. Configure branch protection and required checks separately; repository permissions remain the ultimate security boundary.
