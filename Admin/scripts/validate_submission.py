@@ -203,9 +203,12 @@ def validate_file(head, path):
         raise ValidationError(f"{path}: empty files are not valid assignment submissions.")
 
 
-def validate(base, head, author):
+def validate(base, head, author, repository_owner):
     if not author:
         raise ValidationError("The pull request author could not be identified.")
+    if repository_owner and author.casefold() == repository_owner.casefold():
+        print("Submission validation skipped: repository-owner pull requests are maintenance changes.")
+        return
     students = load_students()
     folder = students.get(author.casefold())
     if folder is None:
@@ -232,9 +235,10 @@ def main():
     parser.add_argument("--base", required=True, help="Base commit SHA of the pull request")
     parser.add_argument("--head", required=True, help="Fetched pull request head commit SHA")
     parser.add_argument("--author", required=True, help="GitHub login of the pull request author")
+    parser.add_argument("--repository-owner", help="GitHub login of the repository owner")
     args = parser.parse_args()
     try:
-        validate(args.base, args.head, args.author)
+        validate(args.base, args.head, args.author, args.repository_owner)
     except ValidationError as error:
         print(f"Submission validation failed: {error}", file=sys.stderr)
         return 1
