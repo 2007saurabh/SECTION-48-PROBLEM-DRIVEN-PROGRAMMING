@@ -3,7 +3,7 @@
 This folder contains repository management resources:
 
 - `config/students.csv` — student names, GitHub usernames, and folder mappings.
-- `config/assignments.csv` — assignment IDs, titles, and deadlines.
+- `config/assignments.csv` — assignment IDs, titles, deadlines, and required file counts.
 - `scripts/` — submission validation and tracker generation.
 - `SUBMISSION_TRACKER.md` — generated submission status report.
 

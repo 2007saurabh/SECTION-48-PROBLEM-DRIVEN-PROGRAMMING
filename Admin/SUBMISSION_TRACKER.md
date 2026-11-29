@@ -2,57 +2,57 @@
 
 Generated automatically from tracked assignment files on `main`. A submission is counted only after its files are merged into this branch.
 
-- **Total students:** 44
+- **Total students:** 43
 - **Total assignments:** 3
-- **Total submitted assignments:** 9
-- **Total pending assignments:** 123
-- **Overall submission percentage:** 6.8%
+- **Total submitted assignments:** 7
+- **Total in-progress assignments:** 2
+- **Total pending assignments:** 120
+- **Overall submission percentage:** 5.4%
 
-| Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Due: 2026-11-28 |
+| Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
-| Akshat Bhardwaj | akshatbhhardwaj122-netizen | Late<br>2026-11-29 | Late<br>2026-11-29 | Late<br>2026-11-29 |
-| Aditi Tewari | NyxSkye | Pending | Pending | Pending |
-| Aashish Kishor | Aashishkishor | Pending | Pending | Pending |
-| MUSTEHSAN NAWAZ | nawaz860 | Late<br>2026-11-29 | Pending | Pending |
-| Kritagya Shrinet | ksXcoder | Pending | Pending | Pending |
-| Swati Tiwari | SwatiTiwari-1 | Pending | Pending | Pending |
-| Saurabh Yadav | 2007saurabh | Late<br>2026-11-29 | Pending | Pending |
-| Mohd Atif | atif8969 | Pending | Pending | Pending |
-| Harsh Verma | Hack44 | Pending | Pending | Pending |
-| Saad Mohammad | SaadM393 | Pending | Pending | Pending |
-| Abhinav Yadav | Abhinav-03y | Pending | Pending | Pending |
-| Anuj Singh | udanuj07 | Pending | Pending | Pending |
-| Ujjwal Kumar | Ujjwal-kumar-85 | Pending | Pending | Pending |
-| Ranvijay Kumar | ranvijay069 | Pending | Pending | Pending |
-| Arman Alam | Armaan-1i | Pending | Pending | Pending |
-| Arnav Yadav | arnav381 | Pending | Pending | Pending |
-| Prince Kumar | Programmer-Prince-Data | Pending | Late<br>2026-11-29 | Pending |
-| Piyush Kumar Gautam | piyush7gautam | Pending | Pending | Pending |
-| Sanad Shakya | Sanad-shakya | Pending | Pending | Pending |
-| Aman Patel | OG-SCARCE | Late<br>2026-11-29 | Late<br>2026-11-29 | Late<br>2026-11-29 |
-| Piyush Sharma | piyush-4-10 | Pending | Pending | Pending |
-| Rajan Kumar Yadav | Rajanku890 | Pending | Pending | Pending |
-| Pragati Rungta | Pragati-Rungta | Pending | Pending | Pending |
-| Aman Prajapati | alphred-x | Pending | Pending | Pending |
-| Shamik Shoeb | Shamik-DedSec | Pending | Pending | Pending |
-| Sumit Shukla | Sumit261codes | Pending | Pending | Pending |
-| Sahil Kumar Jha | sahiljha18 | Pending | Pending | Pending |
-| Tanmay Rajput | tanmay132007 | Pending | Pending | Pending |
-| Shivam Kashyap | kshivam193 | Pending | Pending | Pending |
-| Arvind Kumar | aarvnd | Pending | Pending | Pending |
-| Ram Dixit | ramdixit392-alt | Pending | Pending | Pending |
-| Utkarsh Pandey | utkarshSCSE | Pending | Pending | Pending |
-| Akshat Chaturvedi | Akshat7132 | Pending | Pending | Pending |
-| Ujjawal Gautam | Ujjawal0019 | Pending | Pending | Pending |
-| Kishan Pandey | kishanpandey5253 | Pending | Pending | Pending |
-| Parth Choudhary | parthchoudhary470-code | Pending | Pending | Pending |
-| Anushka Jain | Anushka4n6 | Pending | Pending | Pending |
-| Devansh Ojha | ojhaholic | Pending | Pending | Pending |
-| Abhishek Singh | abhishe0510 | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| — | — | Pending | Pending | Pending |
-| Avishek Chaudhary | Avishekchaudhary01 | Pending | Pending | Pending |
-| Shikhar Katiyar | shikhar-katiyar | Pending | Pending | Pending |
+| Akshat Bhardwaj | akshatbhhardwaj122-netizen | Late<br>6/6 files<br>Completed: 2026-11-29 13:22:05+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 13:22:05+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 13:22:05+05:30 |
+| Aditi Tewari | NyxSkye | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Aashish Kishor | Aashishkishor | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| MUSTEHSAN NAWAZ | nawaz860 | In progress<br>5/6 files<br>First file: 2026-11-29 21:28:30+05:30 | Pending<br>0/8 files | Pending<br>0/4 files |
+| Kritagya Shrinet | ksXcoder | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Swati Tiwari | SwatiTiwari-1 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Saurabh Yadav | 2007saurabh | In progress<br>1/6 files<br>First file: 2026-11-29 09:48:01+05:30 | Pending<br>0/8 files | Pending<br>0/4 files |
+| Mohd Atif | atif8969 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Harsh Verma | Hack44 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Saad Mohammad | SaadM393 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Abhinav Yadav | Abhinav-03y | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Anuj Singh | udanuj07 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Ranvijay Kumar | ranvijay069 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Arman Alam | Armaan-1i | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Arnav Yadav | arnav381 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Prince Kumar | Programmer-Prince-Data | Pending<br>0/6 files | Late<br>8/8 files<br>Completed: 2026-11-29 21:23:04+05:30 | Pending<br>0/4 files |
+| Piyush Kumar Gautam | piyush7gautam | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Sanad Shakya | Sanad-shakya | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Aman Patel | OG-SCARCE | Late<br>6/6 files<br>Completed: 2026-11-29 11:03:47+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 11:04:09+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 11:04:31+05:30 |
+| Piyush Sharma | piyush-4-10 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Rajan Kumar Yadav | Rajanku890 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Pragati Rungta | Pragati-Rungta | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Aman Prajapati | alphred-x | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Shamik Shoeb | Shamik-DedSec | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Sumit Shukla | Sumit261codes | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Sahil Kumar Jha | sahiljha18 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Tanmay Rajput | tanmay132007 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Shivam Kashyap | kshivam193 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Arvind Kumar | aarvnd | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Ram Dixit | ramdixit392-alt | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Utkarsh Pandey | utkarshSCSE | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Akshat Chaturvedi | Akshat7132 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Ujjawal Gautam | Ujjawal0019 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Kishan Pandey | kishanpandey5253 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Parth Choudhary | parthchoudhary470-code | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Anushka Jain | Anushka4n6 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Devansh Ojha | ojhaholic | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Abhishek Singh | abhishe0510 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Shubham Puri | — | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Lavish | — | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Avishek Chaudhary | Avishekchaudhary01 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Shikhar Katiyar | shikhar-katiyar | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 
-Submission dates are the first-parent `main` commit dates when assignment files were added. **Late** means that date is after the configured deadline; late work is included in submitted totals.
+File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline. Late submissions count as submitted.
