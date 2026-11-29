@@ -4,9 +4,9 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 3
-- **Total submitted assignments:** 0
-- **Total pending assignments:** 129
-- **Overall submission percentage:** 0.0%
+- **Total submitted assignments:** 1
+- **Total pending assignments:** 128
+- **Overall submission percentage:** 0.8%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | MUSTEHSAN NAWAZ | nawaz860 | Pending | Pending | Pending |
 | Kritagya Shrinet | ksXcoder | Pending | Pending | Pending |
 | Swati Tiwari | SwatiTiwari-1 | Pending | Pending | Pending |
-| Saurabh Yadav | 2007saurabh | Pending | Pending | Pending |
+| Saurabh Yadav | 2007saurabh | Late<br>2026-11-29 | Pending | Pending |
 | Mohd Atif | atif8969 | Pending | Pending | Pending |
 | Harsh Verma | Hack44 | Pending | Pending | Pending |
 | Saad Mohammad | SaadM393 | Pending | Pending | Pending |
