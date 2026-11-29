@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 3
-- **Total submitted assignments:** 8
+- **Total submitted assignments:** 9
 - **Total in-progress assignments:** 2
-- **Total pending assignments:** 119
-- **Overall submission percentage:** 6.2%
+- **Total pending assignments:** 118
+- **Overall submission percentage:** 7.0%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Ranvijay Kumar | ranvijay069 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Arman Alam | Armaan-1i | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Arnav Yadav | arnav381 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
-| Prince Kumar | Programmer-Prince-Data | Pending<br>0/6 files | Late<br>8/8 files<br>Completed: 2026-11-29 21:23:04+05:30 | Pending<br>0/4 files |
+| Prince Kumar | Programmer-Prince-Data | Pending<br>0/6 files | Late<br>8/8 files<br>Completed: 2026-11-29 21:23:04+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 21:46:08+05:30 |
 | Piyush Kumar Gautam | piyush7gautam | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Sanad Shakya | Sanad-shakya | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Aman Patel | OG-SCARCE | Late<br>6/6 files<br>Completed: 2026-11-29 11:03:47+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 11:04:09+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 11:04:31+05:30 |
