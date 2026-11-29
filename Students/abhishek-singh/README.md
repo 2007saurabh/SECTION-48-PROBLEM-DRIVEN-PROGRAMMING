@@ -1,15 +1,15 @@
-# Assignment Guide — Anushka Jain (student-39)
+# Assignment Guide — Abhishek Singh
 
 Submit your work in the matching assignment folder below. Use source-code files in your chosen programming language; replace `<ext>` in the suggested filenames with that language's extension (for example, `cpp`, `java`, or `py`). Each solution must be a separate, readable file. Include brief comments where requested. Do not submit compiled binaries or zip archives.
 
-- **Student folder:** `Students/student-39/`
-- **GitHub username:** `Anushka4n6`
+- **Student folder:** `Students/abhishek-singh/`
+- **GitHub username:** `abhishe0510`
 - **Detailed assignment brief:** [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md)
 - **Step-by-step submission guide:** [Student and teacher guide (PDF)](../../Instructions/Student-and-Teacher-Guide.pdf)
 
 ## Assignment-01 — CSES (due 2026-11-17)
 
-**Submit 6 source-code files** under `Students/student-39/Assignment-01/`: three approaches for each problem.
+**Submit 6 source-code files** under `Students/abhishek-singh/Assignment-01/`: three approaches for each problem.
 
 | Problem | Greedy | Memoization DP | Tabulation DP |
 |---|---|---|---|
@@ -20,11 +20,11 @@ Use standalone programs that read the problem input and print the answer. In eac
 
 ## Assignment-02 — Graph types (due 2026-11-21)
 
-**Submit 8 source-code files** under `Students/student-39/Assignment-02/`, one example for each graph type in the table in [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md). Use filenames `graph_type_1.<ext>` through `graph_type_8.<ext>` matching table row numbers. Each file must construct or represent a graph with the listed direction, weight, and cycle properties, and include a short comment describing those properties and the example.
+**Submit 8 source-code files** under `Students/abhishek-singh/Assignment-02/`, one example for each graph type in the table in [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md). Use filenames `graph_type_1.<ext>` through `graph_type_8.<ext>` matching table row numbers. Each file must construct or represent a graph with the listed direction, weight, and cycle properties, and include a short comment describing those properties and the example.
 
 ## Assignment-03 — Graph traversal (due 2026-11-28)
 
-**Submit 4 source-code files** under `Students/student-39/Assignment-03/`, one for each problem:
+**Submit 4 source-code files** under `Students/abhishek-singh/Assignment-03/`, one for each problem:
 
 - `leetcode_number_of_islands.<ext>` — LeetCode Number of Islands
 - `leetcode_number_of_provinces.<ext>` — LeetCode Number of Provinces
