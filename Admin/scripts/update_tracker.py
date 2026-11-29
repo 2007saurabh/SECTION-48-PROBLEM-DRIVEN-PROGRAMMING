@@ -46,9 +46,9 @@ def load_students():
                 raise ValueError(f"Admin/config/students.csv:{line_number}: duplicate folder {folder!r}.")
             folders.add(folder.casefold())
             continue
-        elif not name or not username or not SAFE_FOLDER.fullmatch(folder):
+        elif not name or not SAFE_FOLDER.fullmatch(folder):
             raise ValueError(
-                f"Admin/config/students.csv:{line_number}: complete student name, username, and folder are required."
+                f"Admin/config/students.csv:{line_number}: student name and valid folder are required."
             )
         if folder.casefold() in folders:
             raise ValueError(f"Admin/config/students.csv:{line_number}: duplicate folder {folder!r}.")

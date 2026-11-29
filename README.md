@@ -34,7 +34,7 @@ See the [step-by-step student and teacher guide (PDF)](Instructions/Student-and-
 
 ### Register students
 
-Edit [`Admin/config/students.csv`](Admin/config/students.csv). It contains 44 student entries with unique folder names; 41 students are registered and the remaining 3 entries are blank. Two reserved folders are awaiting valid GitHub usernames. Fill both fields for each additional student, keeping each username and folder unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. This repository is currently public, so do not store sensitive information here.
+Edit [`Admin/config/students.csv`](Admin/config/students.csv). It contains 44 student entries with unique folder names: 41 fully registered students, 2 named students awaiting verified GitHub usernames, and 1 empty reserved slot. Fill in each student's name and verified username, keeping usernames and folders unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. This repository is currently public, so do not store sensitive information here.
 
 The registered GitHub username must match the pull request author's GitHub account. Folder names are not usernames and can be changed to your preferred naming convention, provided the CSV and directory agree.
 
@@ -50,7 +50,7 @@ Invite students through **Settings → Collaborators** (or the organization’s 
 
 ### Monitor submissions
 
-[`Admin/SUBMISSION_TRACKER.md`](Admin/SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`, and is also refreshed hourly at the start of each hour (UTC). The workflow commits the tracker only when its generated content differs, so hourly runs that find no changes do not create commits. It lists fully registered students and reports each assignment's non-empty file count against the required total and the exact completion timestamp (or first-file timestamp for partial work), including timezone. Partial assignments are marked In progress; Submitted and Late both count as completed submissions. Reserved rows without student names and usernames are excluded.
+[`Admin/SUBMISSION_TRACKER.md`](Admin/SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`, and is also refreshed hourly at the start of each hour (UTC). The workflow commits the tracker only when its generated content differs, so hourly runs that find no changes do not create commits. It lists every named student and reports each assignment's non-empty file count against the required total and the exact completion timestamp (or first-file timestamp for partial work), including timezone. Partial assignments are marked In progress; Submitted and Late both count as completed submissions. Students without verified GitHub usernames appear with `—` and cannot submit until registered; unnamed reserved rows are excluded.
 
 ## GitHub settings to configure manually
 

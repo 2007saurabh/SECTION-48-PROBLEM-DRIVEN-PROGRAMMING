@@ -61,13 +61,9 @@ def load_students():
                 )
             folders.add(folder.casefold())
             continue
-        if not name or not username or not folder:
+        if not name or not folder:
             raise ValidationError(
-                f"Admin/config/students.csv:{line_number}: fill in the name, username, and folder together."
-            )
-        if not SAFE_USERNAME.fullmatch(username):
-            raise ValidationError(
-                f"Admin/config/students.csv:{line_number}: invalid GitHub username {username!r}."
+                f"Admin/config/students.csv:{line_number}: fill in the name and folder."
             )
         if not SAFE_FOLDER.fullmatch(folder):
             raise ValidationError(
@@ -81,6 +77,13 @@ def load_students():
         if folder.casefold() in folders:
             raise ValidationError(
                 f"Admin/config/students.csv:{line_number}: duplicate folder {folder!r}."
+            )
+        if not username:
+            folders.add(folder.casefold())
+            continue
+        if not SAFE_USERNAME.fullmatch(username):
+            raise ValidationError(
+                f"Admin/config/students.csv:{line_number}: invalid GitHub username {username!r}."
             )
         students[key] = folder
         folders.add(folder.casefold())
