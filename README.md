@@ -34,7 +34,7 @@ See the [step-by-step student and teacher guide (PDF)](Instructions/Student-and-
 
 ### Register students
 
-Edit [`Admin/config/students.csv`](Admin/config/students.csv). It contains 42 student entries with unique folder names; 39 students are registered and the remaining 3 entries are blank. Fill both fields for each additional student, keeping each username and folder unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. This repository is currently public, so do not store sensitive information here.
+Edit [`Admin/config/students.csv`](Admin/config/students.csv). It contains 44 student entries with unique folder names; 41 students are registered and the remaining 3 entries are blank. Two reserved folders are awaiting valid GitHub usernames. Fill both fields for each additional student, keeping each username and folder unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. This repository is currently public, so do not store sensitive information here.
 
 The registered GitHub username must match the pull request author's GitHub account. Folder names are not usernames and can be changed to your preferred naming convention, provided the CSV and directory agree.
 

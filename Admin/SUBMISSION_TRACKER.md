@@ -2,11 +2,11 @@
 
 Generated automatically from tracked assignment files on `main`. A submission is counted only after its files are merged into this branch.
 
-- **Total students:** 42
+- **Total students:** 44
 - **Total assignments:** 3
-- **Total submitted assignments:** 7
-- **Total pending assignments:** 119
-- **Overall submission percentage:** 5.6%
+- **Total submitted assignments:** 8
+- **Total pending assignments:** 124
+- **Overall submission percentage:** 6.1%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
@@ -26,7 +26,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Ranvijay Kumar | ranvijay069 | Pending | Pending | Pending |
 | Arman Alam | Armaan-1i | Pending | Pending | Pending |
 | Arnav Yadav | arnav381 | Pending | Pending | Pending |
-| Prince Kumar | Programmer-Prince-Data | Pending | Pending | Pending |
+| Prince Kumar | Programmer-Prince-Data | Pending | Late<br>2026-11-29 | Pending |
 | Piyush Kumar Gautam | piyush7gautam | Pending | Pending | Pending |
 | Sanad Shakya | Sanad-shakya | Pending | Pending | Pending |
 | Aman Patel | OG-SCARCE | Late<br>2026-11-29 | Late<br>2026-11-29 | Late<br>2026-11-29 |
@@ -52,5 +52,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | — | — | Pending | Pending | Pending |
 | — | — | Pending | Pending | Pending |
 | — | — | Pending | Pending | Pending |
+| Avishek Chaudhary | Avishekchaudhary01 | Pending | Pending | Pending |
+| Shikhar Katiyar | shikhar-katiyar | Pending | Pending | Pending |
 
 Submission dates are the first-parent `main` commit dates when assignment files were added. **Late** means that date is after the configured deadline; late work is included in submitted totals.
