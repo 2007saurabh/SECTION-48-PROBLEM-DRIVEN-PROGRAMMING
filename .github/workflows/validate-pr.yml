@@ -11,6 +11,7 @@ permissions:
 jobs:
   validate:
     name: Validate submission
+    if: github.event.pull_request.author_association != 'OWNER'
     runs-on: ubuntu-latest
     steps:
       - name: Check out trusted base revision
@@ -36,8 +37,10 @@ jobs:
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
           PR_AUTHOR: ${{ github.event.pull_request.user.login }}
+          REPOSITORY_OWNER: ${{ github.repository_owner }}
         run: >-
           python3 Admin/scripts/validate_submission.py
           --base "$BASE_SHA"
           --head "$HEAD_SHA"
           --author "$PR_AUTHOR"
+          --repository-owner "$REPOSITORY_OWNER"

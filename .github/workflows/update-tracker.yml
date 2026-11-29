@@ -7,6 +7,8 @@ on:
       - "Students/**"
       - "Admin/config/students.csv"
       - "Admin/config/assignments.csv"
+  schedule:
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:

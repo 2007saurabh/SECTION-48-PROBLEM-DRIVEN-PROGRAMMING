@@ -12,7 +12,7 @@ from pathlib import Path, PurePosixPath
 ROOT = PurePosixPath("Students")
 ADMIN = Path(__file__).resolve().parents[1]
 STUDENT_FIELDS = ("student_name", "github_username", "folder")
-ASSIGNMENT_FIELDS = ("assignment_id", "assignment_title", "deadline")
+ASSIGNMENT_FIELDS = ("assignment_id", "assignment_title", "deadline", "required_files")
 SAFE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*\Z")
 SAFE_FOLDER = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
 SAFE_USERNAME = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?\Z")
@@ -61,13 +61,9 @@ def load_students():
                 )
             folders.add(folder.casefold())
             continue
-        if not name or not username or not folder:
+        if not name or not folder:
             raise ValidationError(
-                f"Admin/config/students.csv:{line_number}: fill in the name, username, and folder together."
-            )
-        if not SAFE_USERNAME.fullmatch(username):
-            raise ValidationError(
-                f"Admin/config/students.csv:{line_number}: invalid GitHub username {username!r}."
+                f"Admin/config/students.csv:{line_number}: fill in the name and folder."
             )
         if not SAFE_FOLDER.fullmatch(folder):
             raise ValidationError(
@@ -82,6 +78,13 @@ def load_students():
             raise ValidationError(
                 f"Admin/config/students.csv:{line_number}: duplicate folder {folder!r}."
             )
+        if not username:
+            folders.add(folder.casefold())
+            continue
+        if not SAFE_USERNAME.fullmatch(username):
+            raise ValidationError(
+                f"Admin/config/students.csv:{line_number}: invalid GitHub username {username!r}."
+            )
         students[key] = folder
         folders.add(folder.casefold())
     return students
@@ -93,11 +96,21 @@ def load_assignments():
         read_csv(ADMIN / "config/assignments.csv", ASSIGNMENT_FIELDS),
         start=2,
     ):
-        assignment_id, title, deadline = (row[field] for field in ASSIGNMENT_FIELDS)
+        assignment_id, title, deadline, required_files = (
+            row[field] for field in ASSIGNMENT_FIELDS
+        )
         if not assignment_id or not title or not SAFE_ID.fullmatch(assignment_id):
             raise ValidationError(
                 f"Admin/config/assignments.csv:{line_number}: provide a title and a safe assignment ID."
             )
+        try:
+            required_files = int(required_files)
+            if required_files < 1:
+                raise ValueError
+        except ValueError as error:
+            raise ValidationError(
+                f"Admin/config/assignments.csv:{line_number}: required_files must be a positive integer."
+            ) from error
         key = assignment_id.casefold()
         if key in assignments:
             raise ValidationError(
@@ -190,9 +203,12 @@ def validate_file(head, path):
         raise ValidationError(f"{path}: empty files are not valid assignment submissions.")
 
 
-def validate(base, head, author):
+def validate(base, head, author, repository_owner):
     if not author:
         raise ValidationError("The pull request author could not be identified.")
+    if repository_owner and author.casefold() == repository_owner.casefold():
+        print("Submission validation skipped: repository-owner pull requests are maintenance changes.")
+        return
     students = load_students()
     folder = students.get(author.casefold())
     if folder is None:
@@ -219,9 +235,10 @@ def main():
     parser.add_argument("--base", required=True, help="Base commit SHA of the pull request")
     parser.add_argument("--head", required=True, help="Fetched pull request head commit SHA")
     parser.add_argument("--author", required=True, help="GitHub login of the pull request author")
+    parser.add_argument("--repository-owner", help="GitHub login of the repository owner")
     args = parser.parse_args()
     try:
-        validate(args.base, args.head, args.author)
+        validate(args.base, args.head, args.author, args.repository_owner)
     except ValidationError as error:
         print(f"Submission validation failed: {error}", file=sys.stderr)
         return 1

@@ -6,7 +6,7 @@ Step-by-step instructions for students and repository administrators using the s
 
 - `Students/<student-folder>/` contains one section for each registered or reserved student folder. Each section has a `README.md` with the student's submission checklist.
 - `Instructions/ASSIGNMENTS.md` describes the assignment tasks and deadlines.
-- `Admin/config/students.csv` maps GitHub usernames to student folders. `Admin/config/assignments.csv` defines assignment IDs, titles, and deadlines.
+- `Admin/config/students.csv` maps GitHub usernames to student folders. `Admin/config/assignments.csv` defines assignment IDs, titles, deadlines, and required file counts.
 - `.github/workflows/validate-pr.yml` checks pull requests. `.github/workflows/update-tracker.yml` regenerates `Admin/SUBMISSION_TRACKER.md` after student files are merged into `main`.
 - A submission is counted only after its pull request is merged into `main`. Opening a pull request alone does not update the tracker.
 
@@ -78,7 +78,7 @@ Submit one assignment per pull request where possible. Do not edit another stude
 ## 4. Teacher/admin: prepare the repository
 
 1. Register each student in `Admin/config/students.csv`. The GitHub username must exactly match the pull request author, and each folder must be unique and use the existing lowercase slug format. Do not guess usernames; verify them with the student.
-2. Configure assignment IDs and deadlines in `Admin/config/assignments.csv`. Keep IDs identical to the assignment folder names, such as `Assignment-01`.
+2. Configure assignment IDs, deadlines, and required file counts in `Admin/config/assignments.csv`. Keep IDs identical to the assignment folder names, such as `Assignment-01`.
 3. Keep task details and due dates in `Instructions/ASSIGNMENTS.md`; keep per-student file paths and naming instructions in each `Students/<folder>/README.md`.
 4. In repository settings, enable GitHub Actions and set **Settings → Actions → General → Workflow permissions** to allow `GITHUB_TOKEN` read/write access to repository contents. The tracker workflow needs to commit the generated tracker.
 5. Protect `main` by requiring pull requests and the **Validate submission** check. Because the tracker workflow pushes the generated file to `main`, make sure the repository's rules permit the GitHub Actions bot to make that tracker commit.
@@ -91,13 +91,15 @@ Submit one assignment per pull request where possible. Do not edit another stude
 3. Wait for **Validate submission** to pass. Do not merge if it fails. The validator rejects unregistered authors, wrong student folders, unknown assignment IDs, deleted/renamed files, empty files, and `.gitkeep` placeholders.
 4. Review the **Files changed** tab. Check that the files match the assignment checklist and are readable. The automated check does not compile, execute, or assess correctness or originality; perform that review separately.
 5. When satisfied and any required approval is present, click **Merge pull request** (or the merge option required by your branch rules). Do not merge work that has not passed the required check.
-6. After merge, open **Actions → Update submission tracker** and confirm the run succeeds. Then check `Admin/SUBMISSION_TRACKER.md`. Do not edit the generated tracker by hand.
+6. After merge, the tracker refreshes automatically. If it does not update, check **Actions → Update submission tracker** for a failed or pending run, then check `Admin/SUBMISSION_TRACKER.md`. Do not edit the generated tracker by hand.
 
 ## 6. How tracker status is calculated
 
 - The tracker scans files on `main` under each registered student and assignment folder.
 - Non-empty regular files count; `.gitkeep` does not. A folder with only placeholders remains **Pending**.
-- The submission date is based on when assignment files were first added to the first-parent history of `main`.
+- Assignment cells show non-empty files submitted against the required file total. Partial work is **In progress**.
+- Complete assignments show the exact time the required file count was reached; partial assignments show their first-file time. Times use the first-parent `main` commit committer timestamp and include its timezone offset.
+- Named students are included; a missing GitHub username appears as `—` and must be verified before the student can submit. Unnamed reserved folders are excluded.
 - Work submitted after the configured deadline is marked **Late**. Late submissions are included in submitted totals.
 - The update workflow runs on relevant pushes to `main`. It does not count unmerged pull requests.
 

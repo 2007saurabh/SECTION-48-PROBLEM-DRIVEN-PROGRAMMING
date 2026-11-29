@@ -3,7 +3,8 @@
 Submit your work in the matching assignment folder below. Use source-code files in your chosen programming language; replace `<ext>` in the suggested filenames with that language's extension (for example, `cpp`, `java`, or `py`). Each solution must be a separate, readable file. Include brief comments where requested. Do not submit compiled binaries or zip archives.
 
 - **Student folder:** `Students/anuj-singh/`
-- **GitHub username:** `udanuj07`
+- **GitHub ID:** [udanuj07](https://github.com/udanuj07)
+- **LeetCode profile:** [LeetCode](https://leetcode.com/u/43zOrFdPcn/)
 - **Detailed assignment brief:** [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md)
 - **Step-by-step submission guide:** [Student and teacher guide (PDF)](../../Instructions/Student-and-Teacher-Guide.pdf)
 
