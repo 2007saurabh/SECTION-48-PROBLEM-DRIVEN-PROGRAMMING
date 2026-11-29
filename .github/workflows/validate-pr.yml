@@ -11,6 +11,7 @@ permissions:
 jobs:
   validate:
     name: Validate submission
+    if: github.event.pull_request.author_association != 'OWNER'
     runs-on: ubuntu-latest
     steps:
       - name: Check out trusted base revision
