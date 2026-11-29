@@ -50,7 +50,7 @@ Invite students through **Settings → Collaborators** (or the organization’s 
 
 ### Monitor submissions
 
-[`Admin/SUBMISSION_TRACKER.md`](Admin/SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`, and is also refreshed hourly at the start of each hour (UTC). The workflow commits the tracker only when its generated content differs, so hourly runs that find no changes do not create commits. It lists fully registered students and reports each assignment's non-empty file count against the required total and the exact first-file commit timestamp, including timezone. Partial assignments are marked In progress; Submitted and Late both count as completed submissions. Reserved rows without student names and usernames are excluded.
+[`Admin/SUBMISSION_TRACKER.md`](Admin/SUBMISSION_TRACKER.md) is regenerated when assignment/student configuration or student files change on `main`, and is also refreshed hourly at the start of each hour (UTC). The workflow commits the tracker only when its generated content differs, so hourly runs that find no changes do not create commits. It lists fully registered students and reports each assignment's non-empty file count against the required total and the exact completion timestamp (or first-file timestamp for partial work), including timezone. Partial assignments are marked In progress; Submitted and Late both count as completed submissions. Reserved rows without student names and usernames are excluded.
 
 ## GitHub settings to configure manually
 

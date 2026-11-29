@@ -111,7 +111,7 @@ def git_output(*args):
     ).stdout
 
 
-def submitted_at(files):
+def file_added_at(path):
     output = git_output(
         "log",
         "--first-parent",
@@ -119,11 +119,11 @@ def submitted_at(files):
         "--format=%cI",
         "--reverse",
         "--",
-        *files,
+        path,
     ).decode("ascii").splitlines()
     if not output:
         raise ValueError(
-            f"Cannot determine when assignment files were first added: {', '.join(files)}."
+            f"Cannot determine when the assignment file was first added: {path}."
         )
     return datetime.fromisoformat(output[0])
 
@@ -162,21 +162,26 @@ def generate():
             required_files = assignment["required_files"]
             if not file_count:
                 pending_count += 1
-                student_statuses.append(("Pending", 0, required_files, None))
+                student_statuses.append(("Pending", 0, required_files, None, None))
                 continue
-            first_file_at = submitted_at(files)
+            file_timestamps = [file_added_at(path) for path in files]
+            first_file_at = min(file_timestamps)
             if file_count < required_files:
                 in_progress_count += 1
                 status = "In progress"
+                completed_at = None
             else:
                 submitted_count += 1
+                completed_at = sorted(file_timestamps)[required_files - 1]
                 late = (
                     bool(assignment["due_date"])
-                    and first_file_at.astimezone(timezone.utc).date()
+                    and completed_at.astimezone(timezone.utc).date()
                     > assignment["due_date"]
                 )
                 status = "Late" if late else "Submitted"
-            student_statuses.append((status, file_count, required_files, first_file_at))
+            student_statuses.append(
+                (status, file_count, required_files, first_file_at, completed_at)
+            )
         statuses.append(student_statuses)
 
     total_assignments = len(students) * len(assignments)
@@ -207,16 +212,18 @@ def generate():
         name = markdown_cell(student["student_name"]) or "—"
         username = markdown_cell(student["github_username"]) or "—"
         cells = [name, username]
-        for status, file_count, required_files, first_file_at in student_statuses:
+        for status, file_count, required_files, first_file_at, completed_at in student_statuses:
             cell = f"{status}<br>{file_count}/{required_files} files"
-            if first_file_at:
+            if completed_at:
+                cell += f"<br>Completed: {completed_at.isoformat(sep=' ', timespec='seconds')}"
+            elif first_file_at:
                 cell += f"<br>First file: {first_file_at.isoformat(sep=' ', timespec='seconds')}"
             cells.append(cell)
         lines.append("| " + " | ".join(cells) + " |")
     lines.extend(
         [
             "",
-            "File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The first-file timestamp is the exact first-parent `main` commit committer time, including its timezone offset. An assignment is Submitted when its required file count is met; Late means its first file was added after the configured deadline. Late submissions count as submitted.",
+            "File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline. Late submissions count as submitted.",
             "",
         ]
     )

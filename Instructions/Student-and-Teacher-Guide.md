@@ -98,7 +98,7 @@ Submit one assignment per pull request where possible. Do not edit another stude
 - The tracker scans files on `main` under each registered student and assignment folder.
 - Non-empty regular files count; `.gitkeep` does not. A folder with only placeholders remains **Pending**.
 - Assignment cells show non-empty files submitted against the required file total. Partial work is **In progress**.
-- The exact first-file timestamp is the first-parent `main` commit committer time, including its timezone offset.
+- Complete assignments show the exact time the required file count was reached; partial assignments show their first-file time. Times use the first-parent `main` commit committer timestamp and include its timezone offset.
 - Only rows with both a student name and GitHub username are included; reserved folders are excluded.
 - Work submitted after the configured deadline is marked **Late**. Late submissions are included in submitted totals.
 - The update workflow runs on relevant pushes to `main`. It does not count unmerged pull requests.

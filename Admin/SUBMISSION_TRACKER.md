@@ -11,7 +11,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
-| Akshat Bhardwaj | akshatbhhardwaj122-netizen | Late<br>6/6 files<br>First file: 2026-11-29 13:22:05+05:30 | Late<br>8/8 files<br>First file: 2026-11-29 13:22:05+05:30 | Late<br>4/4 files<br>First file: 2026-11-29 13:10:11+05:30 |
+| Akshat Bhardwaj | akshatbhhardwaj122-netizen | Late<br>6/6 files<br>Completed: 2026-11-29 13:22:05+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 13:22:05+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 13:22:05+05:30 |
 | Aditi Tewari | NyxSkye | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Aashish Kishor | Aashishkishor | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | MUSTEHSAN NAWAZ | nawaz860 | In progress<br>5/6 files<br>First file: 2026-11-29 21:28:30+05:30 | Pending<br>0/8 files | Pending<br>0/4 files |
@@ -27,10 +27,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Ranvijay Kumar | ranvijay069 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Arman Alam | Armaan-1i | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Arnav Yadav | arnav381 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
-| Prince Kumar | Programmer-Prince-Data | Pending<br>0/6 files | Late<br>8/8 files<br>First file: 2026-11-29 21:23:04+05:30 | Pending<br>0/4 files |
+| Prince Kumar | Programmer-Prince-Data | Pending<br>0/6 files | Late<br>8/8 files<br>Completed: 2026-11-29 21:23:04+05:30 | Pending<br>0/4 files |
 | Piyush Kumar Gautam | piyush7gautam | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Sanad Shakya | Sanad-shakya | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
-| Aman Patel | OG-SCARCE | Late<br>6/6 files<br>First file: 2026-11-29 11:03:47+05:30 | Late<br>8/8 files<br>First file: 2026-11-29 11:04:09+05:30 | Late<br>4/4 files<br>First file: 2026-11-29 11:04:31+05:30 |
+| Aman Patel | OG-SCARCE | Late<br>6/6 files<br>Completed: 2026-11-29 11:03:47+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 11:04:09+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 11:04:31+05:30 |
 | Piyush Sharma | piyush-4-10 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Rajan Kumar Yadav | Rajanku890 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Pragati Rungta | Pragati-Rungta | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
@@ -53,4 +53,4 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Avishek Chaudhary | Avishekchaudhary01 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Shikhar Katiyar | shikhar-katiyar | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 
-File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The first-file timestamp is the exact first-parent `main` commit committer time, including its timezone offset. An assignment is Submitted when its required file count is met; Late means its first file was added after the configured deadline. Late submissions count as submitted.
+File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline. Late submissions count as submitted.
