@@ -1,10 +1,16 @@
 # PDP Section 48 — Assignment Management System
 
+## Assignment submission quick reference
+
+[Download the step-by-step guide (PDF)](Instructions/Student-and-Teacher-Guide.pdf)
+
+![GitHub Assignment Submission Guide](Instructions/github-assignment-submission-guide.png)
+
 GitHub repository for Section 48 students to submit programming assignments by pull request. GitHub Actions checks submissions without running student code and updates the [submission tracker](Admin/SUBMISSION_TRACKER.md) from files merged into `main`.
 
 The repository is organized into three main folders: [`Students/`](Students/) for student work, [`Instructions/`](Instructions/) for assignment details and notices, and [`Admin/`](Admin/) for configuration, scripts, and tracking. GitHub requires `.github/` to remain at the repository root for Actions and templates.
 
-See the [step-by-step student and teacher guide (PDF)](Instructions/Student-and-Teacher-Guide.pdf). **This repository is currently public:** anyone can read its files. Even if made private, GitHub cannot restrict students to only their own folders; repository members can read the entire repository.
+**This repository is currently public:** anyone can read its files. Even if made private, GitHub cannot restrict students to only their own folders; repository members can read the entire repository.
 
 ## For students
 

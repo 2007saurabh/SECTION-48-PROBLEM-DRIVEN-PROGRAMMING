@@ -4,17 +4,17 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 3
-- **Total submitted assignments:** 9
+- **Total submitted assignments:** 11
 - **Total in-progress assignments:** 2
-- **Total pending assignments:** 118
-- **Overall submission percentage:** 7.0%
+- **Total pending assignments:** 116
+- **Overall submission percentage:** 8.5%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
 | Akshat Bhardwaj | akshatbhhardwaj122-netizen | Late<br>6/6 files<br>Completed: 2026-11-29 13:22:05+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 13:22:05+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 13:22:05+05:30 |
 | Aditi Tewari | NyxSkye | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Aashish Kishor | Aashishkishor | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
-| MUSTEHSAN NAWAZ | nawaz860 | In progress<br>5/6 files<br>First file: 2026-11-29 21:28:30+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 21:45:35+05:30 | Pending<br>0/4 files |
+| MUSTEHSAN NAWAZ | nawaz860 | In progress<br>5/6 files<br>First file: 2026-11-29 21:28:30+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 21:45:35+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 22:38:46+05:30 |
 | Kritagya Shrinet | ksXcoder | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Swati Tiwari | SwatiTiwari-1 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Saurabh Yadav | 2007saurabh | In progress<br>1/6 files<br>First file: 2026-11-29 09:48:01+05:30 | Pending<br>0/8 files | Pending<br>0/4 files |
@@ -22,7 +22,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Harsh Verma | Hack44 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Saad Mohammad | SaadM393 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Abhinav Yadav | Abhinav-03y | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
-| Anuj Singh | udanuj07 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Anuj Singh | udanuj07 | Late<br>6/6 files<br>Completed: 2026-11-29 22:38:03+05:30 | Pending<br>0/8 files | Pending<br>0/4 files |
 | Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Ranvijay Kumar | ranvijay069 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Arman Alam | Armaan-1i | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
