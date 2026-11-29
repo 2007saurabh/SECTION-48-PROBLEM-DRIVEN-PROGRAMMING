@@ -4,9 +4,9 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 42
 - **Total assignments:** 3
-- **Total submitted assignments:** 1
-- **Total pending assignments:** 125
-- **Overall submission percentage:** 0.8%
+- **Total submitted assignments:** 2
+- **Total pending assignments:** 124
+- **Overall submission percentage:** 1.6%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
@@ -29,7 +29,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Prince Kumar | Programmer-Prince-Data | Pending | Pending | Pending |
 | Piyush Kumar Gautam | piyush7gautam | Pending | Pending | Pending |
 | Sanad Shakya | Sanad-shakya | Pending | Pending | Pending |
-| Aman Patel | OG-SCARCE | Pending | Pending | Pending |
+| Aman Patel | OG-SCARCE | Late<br>2026-11-29 | Pending | Pending |
 | Piyush Sharma | piyush-4-10 | Pending | Pending | Pending |
 | Rajan Kumar Yadav | Rajanku890 | Pending | Pending | Pending |
 | Pragati Rungta | Pragati-Rungta | Pending | Pending | Pending |
