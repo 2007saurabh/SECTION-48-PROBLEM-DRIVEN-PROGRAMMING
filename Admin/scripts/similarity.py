@@ -5,7 +5,7 @@ import re
 from collections import defaultdict
 from pathlib import PurePosixPath
 
-THRESHOLD = 0.90
+THRESHOLD = 0.94
 MIN_TOKENS = 20
 FORMATTING_WEIGHT = 0.60
 CODE_WEIGHT = 1 - FORMATTING_WEIGHT
