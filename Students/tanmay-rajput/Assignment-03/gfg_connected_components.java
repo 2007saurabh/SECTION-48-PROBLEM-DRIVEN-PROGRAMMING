@@ -1,42 +1,39 @@
+import java.util.*;
+
 class gfg_connected_components {
 
+    // Counts components using a disjoint-set (union-find) instead of graph traversal.
     int countConnected(int V, ArrayList<ArrayList<Integer>> edges) {
-
-        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
-
+        int[] parent = new int[V];
+        int[] size = new int[V];
         for (int i = 0; i < V; i++) {
-            adj.add(new ArrayList<>());
+            parent[i] = i;
+            size[i] = 1;
         }
 
-        for (ArrayList<Integer> edge : edges) {
-            int u = edge.get(0);
-            int v = edge.get(1);
+        int components = V;
+        for (ArrayList<Integer> e : edges) {
+            int rootA = find(parent, e.get(0));
+            int rootB = find(parent, e.get(1));
+            if (rootA == rootB) continue;
 
-            adj.get(u).add(v);
-            adj.get(v).add(u);
-        }
-
-        boolean[] visited = new boolean[V];
-        int count = 0;
-
-        for (int i = 0; i < V; i++) {
-            if (!visited[i]) {
-                dfs(i, adj, visited);
-                count++;
+            if (size[rootA] < size[rootB]) {
+                int tmp = rootA;
+                rootA = rootB;
+                rootB = tmp;
             }
+            parent[rootB] = rootA;
+            size[rootA] += size[rootB];
+            components--;
         }
-
-        return count;
+        return components;
     }
 
-    void dfs(int node, ArrayList<ArrayList<Integer>> adj, boolean[] visited) {
-
-        visited[node] = true;
-
-        for (int nei : adj.get(node)) {
-            if (!visited[nei]) {
-                dfs(nei, adj, visited);
-            }
+    private int find(int[] parent, int x) {
+        while (parent[x] != x) {
+            parent[x] = parent[parent[x]]; // path halving
+            x = parent[x];
         }
+        return x;
     }
 }

@@ -1,34 +1,30 @@
 import java.util.*;
-import java.lang.*;
-import java.io.*;
- 
-class dice_combinations_greedy
-{
-    static long[] dp;
-    static long mod = 1000000007;
-    public static long fun(int n){
-        if(n < 0){
-            return 0;
-        }
-        if(dp[n] != -1){
-            return dp[n];
-        }
-        if(n == 0 || n == 1){
-            dp[n] = 1;
-            return 1;
-        }
-        
-        dp[n] = (fun(n - 1)+fun(n - 2)+fun(n - 3)+fun(n - 4)+fun(n - 5)+fun(n - 6)) % mod;
-        
-        return dp[n];
-    }
-	public static void main (String[] args) throws java.lang.Exception
-	{
-		Scanner sc = new Scanner (System.in);
-		int input = sc.nextInt();
-	    dp = new long[input + 1];
-	    Arrays.fill(dp, -1);
-		System.out.print(fun(input));
-	}
-}
 
+// Counts ordered dice sequences summing to n using a sliding window of the last six results.
+class dice_combinations_greedy {
+    private static final int MODULO = 1_000_000_007;
+
+    public static void main(String[] args) {
+        Scanner in = new Scanner(System.in);
+        int target = in.nextInt();
+
+        long[] window = new long[6];
+        window[0] = 1; // ways to reach sum 0
+        long current = 1;
+
+        for (int sum = 1; sum <= target; sum++) {
+            long total = 0;
+            for (long w : window) {
+                total += w;
+            }
+            current = total % MODULO;
+            // shift window by one slot
+            for (int k = 5; k > 0; k--) {
+                window[k] = window[k - 1];
+            }
+            window[0] = current;
+        }
+
+        System.out.println(target == 0 ? 1 : current);
+    }
+}

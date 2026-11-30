@@ -1,50 +1,46 @@
 import java.util.*;
 
+// Directed, weighted, acyclic graph (DAG)
+// Vertices are numbered 0 .. vertexCount - 1.
 class graph_type_2 {
+    private static final boolean DIRECTED = true;
+
+    private static Map<Integer, List<String>> buildGraph(Scanner in, int vertexCount, int edgeCount) {
+        Map<Integer, List<String>> graph = new LinkedHashMap<>();
+        for (int v = 0; v < vertexCount; v++) {
+            graph.put(v, new LinkedList<>());
+        }
+        for (int e = 1; e <= edgeCount; e++) {
+            System.out.print("Edge " + e + " (from to weight): ");
+            int from = in.nextInt();
+            int to = in.nextInt();
+            int cost = in.nextInt();
+            graph.get(from).add(to + "(" + cost + ")");
+            if (!DIRECTED) {
+                graph.get(to).add(from + "(" + cost + ")");
+            }
+        }
+        return graph;
+    }
+
+    private static void show(Map<Integer, List<String>> graph) {
+        System.out.println("Adjacency List:");
+        for (Map.Entry<Integer, List<String>> row : graph.entrySet()) {
+            StringBuilder line = new StringBuilder(row.getKey() + " -> ");
+            for (String item : row.getValue()) {
+                line.append(item).append(' ');
+            }
+            System.out.println(line);
+        }
+    }
 
     public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        // Directed, weighted, acyclic graph (DAG)
-        // Vertices are numbered from 0 to vertices - 1.
-        // Enter edges according to the required cycle property.
-
-        System.out.print("Enter number of vertices: ");
-        int vertices = sc.nextInt();
-
-        System.out.print("Enter number of edges: ");
-        int edges = sc.nextInt();
-
-        ArrayList<ArrayList<String>> adj = new ArrayList<>();
-
-        for (int i = 0; i < vertices; i++) {
-            adj.add(new ArrayList<>());
+        try (Scanner in = new Scanner(System.in)) {
+            System.out.print("Vertices: ");
+            int vertexCount = in.nextInt();
+            System.out.print("Edges: ");
+            int edgeCount = in.nextInt();
+            show(buildGraph(in, vertexCount, edgeCount));
         }
-
-        for (int i = 0; i < edges; i++) {
-            System.out.print("Enter source vertex: ");
-            int u = sc.nextInt();
-
-            System.out.print("Enter destination vertex: ");
-            int v = sc.nextInt();
-
-            System.out.print("Enter edge weight: ");
-            int weight = sc.nextInt();
-
-            adj.get(u).add(v + "(" + weight + ")");
-
-        }
-
-        System.out.println("Adjacency List:");
-        for (int i = 0; i < vertices; i++) {
-            System.out.print(i + " -> ");
-            for (String neighbour : adj.get(i)) {
-                System.out.print(neighbour + " ");
-            }
-            System.out.println();
-        }
-
-        sc.close();
     }
 }
