@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 3
-- **Total submitted assignments:** 19
+- **Total submitted assignments:** 20
 - **Total in-progress assignments:** 2
-- **Total pending assignments:** 108
-- **Overall submission percentage:** 14.7%
+- **Total pending assignments:** 107
+- **Overall submission percentage:** 15.5%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Saad Mohammad | SaadM393 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Abhinav Yadav | Abhinav-03y | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Anuj Singh | udanuj07 | Late<br>6/6 files<br>Completed: 2026-11-29 22:38:03+05:30 | Pending<br>0/8 files | Pending<br>0/4 files |
-| Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Pending<br>0/8 files | Late<br>4/4 files<br>Completed: 2026-11-30 10:50:53+05:30 |
 | Ranvijay Kumar | ranvijay069 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Arman Alam | Armaan-1i | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Arnav Yadav | arnav381 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
