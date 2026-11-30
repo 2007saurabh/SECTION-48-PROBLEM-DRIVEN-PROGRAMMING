@@ -28,15 +28,12 @@ class dice_combinations_memoization
         memo[n] = (int) ways;
         return memo[n];
     }
-
     public static void main(String[] args) 
     {
         Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-
         memo = new int[n + 1];
         Arrays.fill(memo, -1);
-
         System.out.println(fun(n));
     }
 }
