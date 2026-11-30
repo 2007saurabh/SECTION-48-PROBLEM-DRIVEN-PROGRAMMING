@@ -8,12 +8,15 @@ import subprocess
 from datetime import date, datetime, timezone
 from pathlib import Path
 
+from similarity import find_reviews, is_source_file
+
 ROOT = Path(__file__).resolve().parents[2]
 ADMIN = ROOT / "Admin"
 STUDENT_FIELDS = ("student_name", "github_username", "folder")
 ASSIGNMENT_FIELDS = ("assignment_id", "assignment_title", "deadline", "required_files")
 SAFE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*\Z")
 SAFE_FOLDER = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
+FILE_HISTORY = {}
 
 
 def read_csv(filename, fields):
@@ -111,21 +114,25 @@ def git_output(*args):
     ).stdout
 
 
-def file_added_at(path):
+def file_history(path):
+    if path in FILE_HISTORY:
+        return FILE_HISTORY[path]
     output = git_output(
         "log",
         "--first-parent",
         "--diff-filter=A",
-        "--format=%cI",
+        "--format=%H%x00%cI",
         "--reverse",
         "--",
         path,
     ).decode("ascii").splitlines()
-    if not output:
+    if not output or "\0" not in output[0]:
         raise ValueError(
             f"Cannot determine when the assignment file was first added: {path}."
         )
-    return datetime.fromisoformat(output[0])
+    commit, timestamp = output[0].split("\0", 1)
+    FILE_HISTORY[path] = (datetime.fromisoformat(timestamp), commit)
+    return FILE_HISTORY[path]
 
 
 def markdown_cell(value):
@@ -142,6 +149,8 @@ def generate():
     submitted_count = 0
     in_progress_count = 0
     pending_count = 0
+    file_records = []
+    student_names = {student["folder"]: student["student_name"] for student in students}
     for student in students:
         student_statuses = []
         for assignment in assignments:
@@ -164,7 +173,23 @@ def generate():
                 pending_count += 1
                 student_statuses.append(("Pending", 0, required_files, None, None))
                 continue
-            file_timestamps = [file_added_at(path) for path in files]
+            file_timestamps = []
+            for path in files:
+                submitted_at, commit = file_history(path)
+                file_timestamps.append(submitted_at)
+                if is_source_file(path):
+                    content = git_output("show", f"{commit}:{path}").decode(
+                        "utf-8", errors="replace"
+                    )
+                    file_records.append(
+                        {
+                            "assignment_id": assignment_id,
+                            "content": content,
+                            "folder": folder,
+                            "path": path,
+                            "submitted_at": submitted_at,
+                        }
+                    )
             first_file_at = min(file_timestamps)
             if file_count < required_files:
                 in_progress_count += 1
@@ -184,6 +209,7 @@ def generate():
             )
         statuses.append(student_statuses)
 
+    similarity_reviews = find_reviews(file_records)
     total_assignments = len(students) * len(assignments)
     percentage = submitted_count * 100 / total_assignments if total_assignments else 0
     lines = [
@@ -212,7 +238,13 @@ def generate():
         name = markdown_cell(student["student_name"]) or "—"
         username = markdown_cell(student["github_username"]) or "—"
         cells = [name, username]
-        for status, file_count, required_files, first_file_at, completed_at in student_statuses:
+        for (
+            status,
+            file_count,
+            required_files,
+            first_file_at,
+            completed_at,
+        ) in student_statuses:
             cell = f"{status}<br>{file_count}/{required_files} files"
             if completed_at:
                 cell += f"<br>Completed: {completed_at.isoformat(sep=' ', timespec='seconds')}"
@@ -220,10 +252,43 @@ def generate():
                 cell += f"<br>First file: {first_file_at.isoformat(sep=' ', timespec='seconds')}"
             cells.append(cell)
         lines.append("| " + " | ".join(cells) + " |")
+    if similarity_reviews:
+        lines.extend(
+            [
+                "",
+                "## Similarity review (manual review only)",
+                "",
+                "| Student | Assignment | File | Similarity | Earlier student | Earlier file | Student submitted | Earlier submission |",
+                "| --- | --- | --- | ---: | --- | --- | --- | --- |",
+            ]
+        )
+        for (folder, assignment_id), reviews in sorted(similarity_reviews.items()):
+            for review in sorted(reviews, key=lambda item: item["path"]):
+                source = review["source"]
+                lines.append(
+                    "| "
+                    + " | ".join(
+                        [
+                            markdown_cell(student_names[folder]),
+                            markdown_cell(assignment_id),
+                            markdown_cell(Path(review["path"]).name),
+                            f"{review['score']:.1%}",
+                            markdown_cell(student_names[source["folder"]]),
+                            markdown_cell(Path(source["path"]).name),
+                            review["submitted_at"].isoformat(
+                                sep=" ", timespec="seconds"
+                            ),
+                            source["submitted_at"].isoformat(
+                                sep=" ", timespec="seconds"
+                            ),
+                        ]
+                    )
+                    + " |"
+                )
     lines.extend(
         [
             "",
-            "File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline. Late submissions count as submitted.",
+            "File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline. Late submissions count as submitted. Similarity reviews compare the original source files first merged to `main`, within the same assignment and filename. The score weights formatting-preserving whole-file text similarity at 60% and comment-insensitive code-token similarity (including identifiers) at 40%; files need at least 20 tokens and scores of 90% or higher are listed with both submission times. Akshat Bhardwaj and Pragati Rungta are excluded from both sides of comparisons. These are review leads, not findings of misconduct.",
             "",
         ]
     )
