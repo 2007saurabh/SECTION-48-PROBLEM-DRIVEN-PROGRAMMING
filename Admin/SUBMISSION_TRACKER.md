@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 3
-- **Total submitted assignments:** 23
+- **Total submitted assignments:** 24
 - **Total in-progress assignments:** 2
-- **Total pending assignments:** 104
-- **Overall submission percentage:** 17.8%
+- **Total pending assignments:** 103
+- **Overall submission percentage:** 18.6%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 |
 | --- | --- | --- | --- | --- |
@@ -48,7 +48,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Kishan Pandey | kishanpandey5253 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Parth Choudhary | parthchoudhary470-code | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Anushka Jain | Anushka4n6 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
-| Devansh Ojha | ojhaholic | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
+| Devansh Ojha | ojhaholic | Late<br>6/6 files<br>Completed: 2026-11-30 23:40:58+05:30 | Pending<br>0/8 files | Pending<br>0/4 files |
 | Abhishek Singh | abhishe0510 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Shubham Puri | — | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
 | Lavish | — | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files |
