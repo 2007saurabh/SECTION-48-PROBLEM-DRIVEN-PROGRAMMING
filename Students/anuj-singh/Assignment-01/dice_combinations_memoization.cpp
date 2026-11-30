@@ -2,27 +2,37 @@
 #include <vector>
 using namespace std;
 
-const int MOD = 1000000007;
-vector<int> memo;
+class DiceCounter {
+    static const long long LIMIT = 1000000007LL;
+    int target;
+    vector<long long> saved;
 
-int ways(int s) {
-    if (s == 0) return 1;
-    if (memo[s] != -1) return memo[s];
-
-    long long total = 0;
-    for (int die = 1; die <= 6 && die <= s; die++) {
-        total = (total + ways(s - die)) % MOD;
+public:
+    explicit DiceCounter(int n) : target(n), saved(n + 1, -1) {
+        saved[n] = 1;
     }
-    return memo[s] = total;
-}
+
+    long long countFrom(int sum) {
+        long long &result = saved[sum];
+        if (result >= 0) return result;
+
+        long long running = 0;
+        for (int face = 1; face <= 6; ++face) {
+            if (sum + face > target) break;
+            running += countFrom(sum + face);
+        }
+        return result = running % LIMIT;
+    }
+
+    long long solve() {
+        for (int start = target - 1000; start > 0; start -= 1000) countFrom(start);
+        return countFrom(0);
+    }
+};
 
 int main() {
     int n;
     cin >> n;
-    memo.assign(n + 1, -1);
-
-    for (int s = 1000; s < n; s += 1000) ways(s);
-
-    cout << ways(n) << endl;
-    return 0;
+    DiceCounter counter(n);
+    cout << counter.solve() << '\n';
 }
