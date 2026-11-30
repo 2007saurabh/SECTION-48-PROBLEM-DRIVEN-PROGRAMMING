@@ -111,7 +111,7 @@ class SimilarityTests(unittest.TestCase):
 
         self.assertEqual(find_reviews(submissions), {})
 
-    def test_similarity_threshold_is_inclusive_at_ninety_percent(self):
+    def test_similarity_threshold_is_inclusive_at_ninety_four_percent(self):
         earlier = datetime(2026, 1, 1, tzinfo=timezone.utc)
         later = datetime(2026, 1, 2, tzinfo=timezone.utc)
         code = " ".join(f"token{index}" for index in range(25))

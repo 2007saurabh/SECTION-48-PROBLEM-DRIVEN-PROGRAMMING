@@ -8,7 +8,10 @@ import subprocess
 from datetime import date, datetime, timezone
 from pathlib import Path
 
-from similarity import find_reviews, is_source_file
+if __package__:
+    from .similarity import find_reviews, is_source_file
+else:
+    from similarity import find_reviews, is_source_file
 
 ROOT = Path(__file__).resolve().parents[2]
 ADMIN = ROOT / "Admin"
@@ -175,11 +178,11 @@ def generate():
                 continue
             file_timestamps = []
             for path in files:
-                submitted_at, commit = file_history(path)
+                submitted_at, _ = file_history(path)
                 file_timestamps.append(submitted_at)
                 if is_source_file(path):
-                    content = git_output("show", f"{commit}:{path}").decode(
-                        "utf-8", errors="replace"
+                    content = (ROOT / path).read_text(
+                        encoding="utf-8", errors="replace"
                     )
                     file_records.append(
                         {
@@ -288,7 +291,7 @@ def generate():
     lines.extend(
         [
             "",
-            "File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline. Late submissions count as submitted. Similarity reviews compare the original source files first merged to `main`, within the same assignment and filename. The score weights formatting-preserving whole-file text similarity at 60% and comment-insensitive code-token similarity (including identifiers) at 40%; files need at least 20 tokens and scores of 90% or higher are listed with both submission times. Akshat Bhardwaj and Pragati Rungta are excluded from both sides of comparisons. These are review leads, not findings of misconduct.",
+            "File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline. Late submissions count as submitted. Similarity reviews compare the latest source files on `main`, within the same assignment and filename; submission times remain the first-add timestamps. The score weights formatting-preserving whole-file text similarity at 60% and comment-insensitive code-token similarity (including identifiers) at 40%; files need at least 20 tokens and scores of 94% or higher are listed with both submission times. Akshat Bhardwaj and Pragati Rungta are excluded from both sides of comparisons. These are review leads, not findings of misconduct.",
             "",
         ]
     )
