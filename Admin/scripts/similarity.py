@@ -5,8 +5,11 @@ import re
 from collections import defaultdict
 from pathlib import PurePosixPath
 
-THRESHOLD = 0.75
+THRESHOLD = 0.90
 MIN_TOKENS = 20
+FORMATTING_WEIGHT = 0.60
+CODE_WEIGHT = 1 - FORMATTING_WEIGHT
+EXCLUDED_STUDENTS = {"akshat-bhardwaj", "pragati-rungta"}
 SOURCE_EXTENSIONS = {
     ".c",
     ".cc",
@@ -59,14 +62,26 @@ def similarity(left, right):
     right_tokens = tokenize(right)
     if min(len(left_tokens), len(right_tokens)) < MIN_TOKENS:
         return 0.0
-    return difflib.SequenceMatcher(None, left_tokens, right_tokens).ratio()
+    formatting_similarity = difflib.SequenceMatcher(
+        None, left, right, autojunk=False
+    ).ratio()
+    code_similarity = difflib.SequenceMatcher(
+        None, left_tokens, right_tokens, autojunk=False
+    ).ratio()
+    return (
+        FORMATTING_WEIGHT * formatting_similarity
+        + CODE_WEIGHT * code_similarity
+    )
 
 
 def find_reviews(submissions):
     """Return each later student's strongest qualifying earlier match per assignment."""
     by_assignment = defaultdict(list)
     for submission in submissions:
-        if is_source_file(submission["path"]):
+        if (
+            is_source_file(submission["path"])
+            and submission["folder"].casefold() not in EXCLUDED_STUDENTS
+        ):
             by_assignment[submission["assignment_id"]].append(submission)
 
     reviews = defaultdict(list)
@@ -82,7 +97,7 @@ def find_reviews(submissions):
                 ):
                     continue
                 score = similarity(candidate["content"], source["content"])
-                if score > THRESHOLD:
+                if score >= THRESHOLD:
                     matches.append((score, source["submitted_at"], source))
             if matches:
                 score, _, source = max(
