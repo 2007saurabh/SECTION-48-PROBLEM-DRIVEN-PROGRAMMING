@@ -1,24 +1,21 @@
 import java.util.*;
 
+// Bottom-up: dp[i] gathers contributions pushed forward from earlier sums.
 class dice_combinations_tabulation {
-    static long mod = 1000000007;
+    private static final int MOD = 1_000_000_007;
 
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
+        int n = new Scanner(System.in).nextInt();
+        int[] ways = new int[n + 7];
+        ways[0] = 1;
 
-        long[] dp = new long[n + 1];
-
-        dp[0] = 1;
-
-        for (int i = 1; i <= n; i++) {
-            for (int j = 1; j <= 6; j++) {
-                if (i >= j) {
-                    dp[i] = (dp[i] + dp[i - j]) % mod;
-                }
+        for (int from = 0; from < n; from++) {
+            if (ways[from] == 0) continue;
+            for (int roll = 1; roll <= 6; roll++) {
+                int to = from + roll;
+                ways[to] = (ways[to] + ways[from]) % MOD;
             }
         }
-
-        System.out.println(dp[n]);
+        System.out.println(ways[n]);
     }
 }
