@@ -3,8 +3,6 @@ class dice_combinations_memoization
 {
     static final int MOD = 1000000007;
     static int[] memo;
-
-    // fun(n) returns the number of ordered ways to make sum n.
     static int fun(int n) 
     {
         if (n == 0) 
@@ -16,8 +14,6 @@ class dice_combinations_memoization
             return memo[n];
         }
         long ways = 0;
-
-        // Try every possible last die value from 1 to 6.
         for (int dice = 1; dice <= 6; dice++) 
         {
             if (n - dice >= 0) 
