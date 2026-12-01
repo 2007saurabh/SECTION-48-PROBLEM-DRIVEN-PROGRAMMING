@@ -5,8 +5,8 @@ Generated automatically from tracked assignment files on `main`. A submission is
 - **Total students:** 43
 - **Total assignments:** 4
 - **Total submitted assignments:** 36
-- **Total in-progress assignments:** 4
-- **Total pending assignments:** 132
+- **Total in-progress assignments:** 5
+- **Total pending assignments:** 131
 - **Overall submission percentage:** 20.9%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-01 |
@@ -39,7 +39,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Sumit Shukla | Sumit261codes | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Sahil Kumar Jha | sahiljha18 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Tanmay Rajput | tanmay132007 | Late<br>6/6 files<br>Completed: 2026-11-29 22:48:37+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 23:11:35+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 23:11:35+05:30 | Pending<br>0/4 files |
-| Shivam Kashyap | kshivam193 | Late<br>6/6 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>8/8 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 10:08:08+05:30 | Pending<br>0/4 files |
+| Shivam Kashyap | kshivam193 | Late<br>6/6 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>8/8 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 10:08:08+05:30 | In progress<br>1/4 files<br>First file: 2026-12-01 23:24:06+05:30 |
 | Arvind Kumar | aarvnd | Late<br>6/6 files<br>Completed: 2026-11-30 12:03:15+05:30 | Late<br>8/8 files<br>Completed: 2026-11-30 12:03:44+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 12:04:50+05:30 | Pending<br>0/4 files |
 | Ram Dixit | ramdixit392-alt | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | In progress<br>1/4 files<br>First file: 2026-12-01 22:23:09+05:30 |
 | Utkarsh Pandey | utkarshSCSE | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
