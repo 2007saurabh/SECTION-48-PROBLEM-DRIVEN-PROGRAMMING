@@ -1,7 +1,7 @@
 import java.util.*;
 class removing_digits_memoization 
 {
-    static int[] memo;
+    int[] memo;
     static int fun(int n) 
     {
         if (n == 0) 
