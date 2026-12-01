@@ -1,50 +1,64 @@
+import java.util.Arrays;
+import java.util.Scanner;
 
-import java.util.*;
+public class dice_combinations_memoization {
 
-public class DiceWays {
+    private static final int MOD = 1_000_000_007;
 
-    static final int MOD = 1000000007;
-    static int[] memo;
+    /*
+     * Top-down memoization using an explicit stack.
+     * This avoids Java call-stack overflow for large CSES input values.
+     * memo[sum] stores the number of ordered ways to make 'sum'.
+     */
+    private static int countWays(int target) {
+        int[] memo = new int[target + 1];
+        Arrays.fill(memo, -1);
+        memo[0] = 1;
 
-    static int countWays(int sum) {
+        int[] stack = new int[target + 1];
+        int top = 0;
+        stack[top] = target;
 
-        if (sum == 0) {
-            return 1;
+        while (top >= 0) {
+            int sum = stack[top];
+
+            if (memo[sum] != -1) {
+                top--;
+                continue;
+            }
+
+            boolean dependencyFound = false;
+
+            for (int dice = 1; dice <= 6 && dice <= sum; dice++) {
+                int next = sum - dice;
+
+                if (memo[next] == -1) {
+                    stack[++top] = next;
+                    dependencyFound = true;
+                    break;
+                }
+            }
+
+            if (!dependencyFound) {
+                long ways = 0;
+
+                for (int dice = 1; dice <= 6 && dice <= sum; dice++) {
+                    ways += memo[sum - dice];
+                    ways %= MOD;
+                }
+
+                memo[sum] = (int) ways;
+            }
         }
 
-        if (sum < 0) {
-            return 0;
-        }
-
-        if (memo[sum] != -1) {
-            return memo[sum];
-        }
-
-        int result = 0;
-
-        int dice = 1;
-        while (dice <= 6) {
-            result = (int)((result + (long)countWays(sum - dice)) % MOD);
-            dice++;
-        }
-
-        memo[sum] = result;
-
-        return result;
+        return memo[target];
     }
 
     public static void main(String[] args) {
-
         Scanner input = new Scanner(System.in);
 
         int target = input.nextInt();
-
-        memo = new int[target + 1];
-        Arrays.fill(memo, -1);
-
-        int answer = countWays(target);
-
-        System.out.println(answer);
+        System.out.println(countWays(target));
 
         input.close();
     }

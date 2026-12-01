@@ -1,53 +1,70 @@
+import java.util.Arrays;
+import java.util.Scanner;
 
-import java.util.*;
+public class removing_digits_memoization {
 
-public class RemovingDigitsMemo {
+    /*
+     * Top-down memoization using an explicit stack.
+     * This avoids Java call-stack overflow for large input values.
+     * memo[value] stores the minimum operations needed to reach zero.
+     */
+    private static int findMinSteps(int number) {
+        int[] memo = new int[number + 1];
+        Arrays.fill(memo, -1);
+        memo[0] = 0;
 
-    static int[] memo;
+        int[] stack = new int[number + 1];
+        int top = 0;
+        stack[top] = number;
 
-    static int findMinSteps(int num) {
+        while (top >= 0) {
+            int value = stack[top];
 
-        if (num == 0) {
-            return 0;
-        }
-
-        if (memo[num] != -1) {
-            return memo[num];
-        }
-
-        int answer = Integer.MAX_VALUE;
-        int current = num;
-
-        while (current > 0) {
-
-            int digit = current % 10;
-
-            if (digit > 0) {
-
-                int steps = 1 + findMinSteps(num - digit);
-
-                if (steps < answer) {
-                    answer = steps;
-                }
+            if (memo[value] != -1) {
+                top--;
+                continue;
             }
 
-            current /= 10;
+            boolean dependencyFound = false;
+            int current = value;
+
+            while (current > 0) {
+                int digit = current % 10;
+
+                if (digit > 0 && memo[value - digit] == -1) {
+                    stack[++top] = value - digit;
+                    dependencyFound = true;
+                    break;
+                }
+
+                current /= 10;
+            }
+
+            if (!dependencyFound) {
+                int best = Integer.MAX_VALUE;
+                current = value;
+
+                while (current > 0) {
+                    int digit = current % 10;
+
+                    if (digit > 0) {
+                        best = Math.min(best, 1 + memo[value - digit]);
+                    }
+
+                    current /= 10;
+                }
+
+                memo[value] = best;
+            }
         }
 
-        memo[num] = answer;
-
-        return answer;
+        return memo[number];
     }
 
     public static void main(String[] args) {
-
         Scanner input = new Scanner(System.in);
 
         int number = input.nextInt();
-
-        memo = new int[number + 1];
-        Arrays.fill(memo, -1);
-
         System.out.println(findMinSteps(number));
 
         input.close();
