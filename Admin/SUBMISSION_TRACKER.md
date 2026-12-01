@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 4
-- **Total submitted assignments:** 32
+- **Total submitted assignments:** 34
 - **Total in-progress assignments:** 4
-- **Total pending assignments:** 136
-- **Overall submission percentage:** 18.6%
+- **Total pending assignments:** 134
+- **Overall submission percentage:** 19.8%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-01 |
 | --- | --- | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Harsh Verma | Hack44 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Saad Mohammad | SaadM393 | Late<br>6/6 files<br>Completed: 2026-12-01 22:25:07+05:30 | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Abhinav Yadav | Abhinav-03y | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
-| Anuj Singh | udanuj07 | Pending<br>0/6 files | Pending<br>0/8 files | Late<br>4/4 files<br>Completed: 2026-11-30 21:04:20+05:30 | Pending<br>0/4 files |
+| Anuj Singh | udanuj07 | Late<br>6/6 files<br>Completed: 2026-12-01 23:21:54+05:30 | Late<br>8/8 files<br>Completed: 2026-12-01 23:21:54+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 21:04:20+05:30 | Pending<br>0/4 files |
 | Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Pending<br>0/8 files | Late<br>4/4 files<br>Completed: 2026-11-30 10:50:53+05:30 | Pending<br>0/4 files |
 | Ranvijay Kumar | ranvijay069 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Arman Alam | Armaan-1i | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
