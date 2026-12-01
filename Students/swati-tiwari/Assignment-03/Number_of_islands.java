@@ -6,7 +6,6 @@ class Solution
         {
             return 0;
         }
-
         int rows = grid.length;
         int cols = grid[0].length;
         int count = 0;
@@ -31,8 +30,7 @@ class Solution
         {
             return;
         }
-        grid[row][col] = '0';
-        
+        grid[row][col] = '0';        
         dfs(grid, row - 1, col);
         dfs(grid, row + 1, col);
         dfs(grid, row, col - 1);
