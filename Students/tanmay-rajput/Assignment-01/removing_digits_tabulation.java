@@ -1,29 +1,26 @@
 import java.util.*;
- 
+
+// Forward-pushing DP: from each reachable value, relax every value reachable by subtracting one digit.
 class removing_digits_tabulation {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
- 
-        int[] dp = new int[n + 1];
- 
-        Arrays.fill(dp, Integer.MAX_VALUE);
-        dp[0] = 0;
- 
-        for (int i = 1; i <= n; i++) {
-            int temp = i;
- 
-            while (temp > 0) {
-                int digit = temp % 10;
-                temp = temp / 10;
- 
-                if (digit == 0) continue;
- 
-                dp[i] = Math.min(dp[i], 1 + dp[i - digit]);
+        int n = new Scanner(System.in).nextInt();
+        int INF = Integer.MAX_VALUE / 2;
+        int[] steps = new int[n + 1];
+        Arrays.fill(steps, INF);
+        steps[n] = 0;
+
+        for (int cur = n; cur > 0; cur--) {
+            if (steps[cur] >= INF) continue;
+            boolean[] seen = new boolean[10];
+            for (int t = cur; t > 0; t /= 10) {
+                seen[t % 10] = true;
+            }
+            for (int d = 1; d <= 9; d++) {
+                if (seen[d] && cur - d >= 0) {
+                    steps[cur - d] = Math.min(steps[cur - d], steps[cur] + 1);
+                }
             }
         }
- 
-        System.out.println(dp[n]);
+        System.out.println(steps[0]);
     }
 }
-
