@@ -48,3 +48,14 @@ Submit four code files, one solution for each problem:
 - GeeksforGeeks: Number of Connected Components / connected components in an undirected graph
 
 Use clear filenames identifying the platform and problem. Include any required driver or input-handling code for your chosen platform.
+
+## Assignment-04: BFS and DFS grid traversals — due 2026-12-01
+
+Submit four code files under `Students/<your-folder>/Assignment-04/`:
+
+1. `gfg_number_of_islands_bfs.<ext>` — GeeksforGeeks [Find the number of islands](https://www.geeksforgeeks.org/problems/find-the-number-of-islands/1), solved using breadth-first search (BFS).
+2. `leetcode_flood_fill_bfs.<ext>` — LeetCode [Flood Fill](https://leetcode.com/problems/flood-fill/), solved using BFS.
+3. `leetcode_number_of_enclaves_bfs.<ext>` — LeetCode [Number of Enclaves](https://leetcode.com/problems/number-of-enclaves/), solved using BFS.
+4. `leetcode_number_of_enclaves_dfs.<ext>` — LeetCode [Number of Enclaves](https://leetcode.com/problems/number-of-enclaves/), solved using depth-first search (DFS).
+
+Use the required function signature for each problem, or include a standalone driver and input handling. Keep each solution in a separate source file and use the extension for your chosen language.
