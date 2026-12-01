@@ -1,5 +1,6 @@
-public class Graph2{
+public class graph_type_8{
     public static void main(String[] args){
+        //Undirected unweighted acyclic graph: a file-system hierarchy.
         int[][] graph = {
             {0, 1, 1, 0},
             {1, 0, 0, 0},
