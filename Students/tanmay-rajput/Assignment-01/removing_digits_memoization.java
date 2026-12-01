@@ -1,45 +1,29 @@
 import java.util.*;
-import java.lang.*;
-import java.io.*;
- 
-class removing_digits_memoization
-{
-    static int[] dp;
-    public static int[] fun1(int n, String s){
-        int[] arr = new int[s.length()];
-        int num = 0;
-        int counter = s.length() - 1;
-        
-        while(n != 0){
-            num = n % 10;
-            n = n / 10;
-            arr[counter] = num;
-            counter--;
-        }
-        return arr;
-    }
-    public static int fun2(int n){
-        if (dp[n] != Integer.MAX_VALUE){
-            return dp[n];
-        } 
-        String s = Integer.toString(n);
-        int[] arr = new int[s.length()];
-        arr = fun1(n, s);
-        for(int i = 0; i < s.length(); i++){
-            if(arr[i] == 0) continue;
-            dp[n] = Math.min(dp[n], 1 + fun2(n - arr[i]));
-        }
-        return dp[n];
-    }
-	public static void main (String[] args) throws java.lang.Exception
-	{
-	    Scanner sc = new Scanner(System.in);
-        int input = sc.nextInt();
-        dp = new int[input + 1];
-        Arrays.fill(dp, Integer.MAX_VALUE);
-        dp[0] = 0;
-        fun2(input);
-        System.out.println(dp[input]);
-	}
-}
 
+// Top-down DP with an explicit "unknown" marker; digits read from the string form.
+class removing_digits_memoization {
+    private static final int UNKNOWN = -1;
+    private static int[] best;
+
+    private static int minSteps(int n) {
+        if (n == 0) return 0;
+        if (best[n] != UNKNOWN) return best[n];
+
+        int answer = Integer.MAX_VALUE;
+        for (char ch : String.valueOf(n).toCharArray()) {
+            int d = ch - '0';
+            if (d == 0) continue;
+            answer = Math.min(answer, minSteps(n - d) + 1);
+        }
+        return best[n] = answer;
+    }
+
+    public static void main(String[] args) {
+        int n = new Scanner(System.in).nextInt();
+        best = new int[n + 1];
+        Arrays.fill(best, UNKNOWN);
+        // warm the table bottom-up to avoid deep recursion
+        for (int i = 1; i <= n; i++) minSteps(i);
+        System.out.println(minSteps(n));
+    }
+}

@@ -1,37 +1,32 @@
 import java.util.*;
 
+// Top-down version: cache keyed by remaining sum, stored in a HashMap.
 class dice_combinations_memoization {
-    static long mod = 1000000007;
-    static long[] dp;
+    private static final long MODULO = 1_000_000_007L;
+    private static final Map<Integer, Long> cache = new HashMap<>();
 
-    static long solve(int n) {
+    private static long ways(int remaining) {
+        if (remaining == 0) return 1L;
+        Long hit = cache.get(remaining);
+        if (hit != null) return hit;
 
-        if (n == 0) {
-            return 1;
+        long sum = 0;
+        int face = 1;
+        while (face <= 6 && face <= remaining) {
+            sum += ways(remaining - face);
+            face++;
         }
-
-        if (dp[n] != -1) {
-            return dp[n];
-        }
-
-        long ans = 0;
-
-        for (int j = 1; j <= 6; j++) {
-            if (n - j >= 0) {
-                ans = (ans + solve(n - j)) % mod;
-            }
-        }
-
-        return dp[n] = ans;
+        sum %= MODULO;
+        cache.put(remaining, sum);
+        return sum;
     }
 
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
-        int n = sc.nextInt();
-
-        dp = new long[n + 1];
-        Arrays.fill(dp, -1);
-
-        System.out.println(solve(n));
+        int n = new Scanner(System.in).nextInt();
+        // fill bottom-up first so recursion depth stays small for large n
+        for (int i = 1; i <= n; i++) {
+            ways(i);
+        }
+        System.out.println(ways(n));
     }
 }
