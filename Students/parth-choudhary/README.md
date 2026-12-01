@@ -33,3 +33,14 @@ Use standalone programs that read the problem input and print the answer. In eac
 - `gfg_connected_components.<ext>` — GeeksforGeeks Number of Connected Components
 
 Use the required function signature for the platform, or include a standalone driver and input handling. See [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md) for problem links and details.
+
+## Assignment-04 — BFS and DFS grid traversals (due 2026-12-01)
+
+**Submit 4 source-code files** under `Students/parth-choudhary/Assignment-04/`, one solution for each:
+
+- `gfg_number_of_islands_bfs.<ext>` — GeeksforGeeks Find the number of islands using BFS.
+- `leetcode_flood_fill_bfs.<ext>` — LeetCode Flood Fill using BFS.
+- `leetcode_number_of_enclaves_bfs.<ext>` — LeetCode Number of Enclaves using BFS.
+- `leetcode_number_of_enclaves_dfs.<ext>` — LeetCode Number of Enclaves using DFS.
+
+Use the required function signature for the platform, or include a standalone driver and input handling. See [ASSIGNMENTS.md](../../Instructions/ASSIGNMENTS.md) for problem links and details.
