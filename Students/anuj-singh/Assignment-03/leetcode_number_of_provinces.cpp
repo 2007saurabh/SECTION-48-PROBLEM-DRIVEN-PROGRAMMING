@@ -1,34 +1,39 @@
-// LeetCode 547 - Number of Provinces (DFS on adjacency matrix)
-// One DFS covers one province, so count how many times a DFS is started.
-// Time: O(n^2), Space: O(n)
-
+#include <iostream>
 #include <vector>
 using namespace std;
 
 class Solution {
-public:
-    int findCircleNum(vector<vector<int>>& isConnected) {
-        vector<char> marked(isConnected.size(), 0);
-        int groups = 0;
-
-        for (int i = 0; i < (int)isConnected.size(); i++) {
-            if (marked[i]) continue;
-            markProvince(i, isConnected, marked);
-            ++groups;
-        }
-        return groups;
-    }
-
-private:
-    void markProvince(int current, const vector<vector<int>>& matrix,
-                      vector<char>& marked) {
-        if (marked[current]) return;
-        marked[current] = 1;
-
-        for (int other = 0; other < (int)matrix[current].size(); other++) {
-            if (matrix[current][other]) {
-                markProvince(other, matrix, marked);
+    void visit(int city, const vector<vector<int>>& isConnected, vector<bool>& seen) {
+        seen[city] = true;
+        for (int next = 0; next < (int)isConnected.size(); next++) {
+            if (isConnected[city][next] == 1 && !seen[next]) {
+                visit(next, isConnected, seen);
             }
         }
     }
+
+public:
+    int findCircleNum(vector<vector<int>>& isConnected) {
+        int n = isConnected.size();
+        vector<bool> seen(n, false);
+        int provinces = 0;
+        for (int city = 0; city < n; city++) {
+            if (!seen[city]) {
+                provinces++;
+                visit(city, isConnected, seen);
+            }
+        }
+        return provinces;
+    }
 };
+
+int main() {
+    int n;
+    cin >> n;
+    vector<vector<int>> isConnected(n, vector<int>(n));
+    for (auto& row : isConnected) {
+        for (int& value : row) cin >> value;
+    }
+    cout << Solution().findCircleNum(isConnected) << endl;
+    return 0;
+}
