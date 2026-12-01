@@ -1,7 +1,7 @@
 import java.util.*;
 public class removing_digits_greedy 
 {
-    static int largestDigit(int num) 
+    int largestDigit(int num) 
     {
         int largest = 0;
         while (num > 0) 
