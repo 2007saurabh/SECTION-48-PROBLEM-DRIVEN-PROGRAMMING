@@ -42,6 +42,17 @@ Submit **four source-code files** under `Students/<your-folder>/Assignment-03/`:
 
 Use the platform's required function signature, or include a standalone driver and input handling. The individual student `README.md` has the full checklist and links.
 
+### Assignment-04: BFS and DFS grid traversals — due 2026-12-01
+
+Submit **four source-code files** under `Students/<your-folder>/Assignment-04/`:
+
+- `gfg_number_of_islands_bfs.<ext>` — GeeksforGeeks Find the number of islands using BFS.
+- `leetcode_flood_fill_bfs.<ext>` — LeetCode Flood Fill using BFS.
+- `leetcode_number_of_enclaves_bfs.<ext>` — LeetCode Number of Enclaves using BFS.
+- `leetcode_number_of_enclaves_dfs.<ext>` — LeetCode Number of Enclaves using DFS.
+
+Use the platform's required function signature, or include a standalone driver and input handling. See `Instructions/ASSIGNMENTS.md` for problem links.
+
 ## 3. Student submission: step by step
 
 1. Confirm your GitHub username and folder in `Admin/config/students.csv`, or ask the teacher to register/correct them before submitting.
