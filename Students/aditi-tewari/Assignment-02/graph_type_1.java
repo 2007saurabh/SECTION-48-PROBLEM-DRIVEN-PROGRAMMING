@@ -1,5 +1,6 @@
-public class Graph1{
+public class graph_type_1{
     public static void main(String[] args){
+        //Directed weighted cyclic graph with a cycle at 0 -> 2 -> 0.
         int[][] graph={
             {0, 9, 0},
             {0, 0, 7},
