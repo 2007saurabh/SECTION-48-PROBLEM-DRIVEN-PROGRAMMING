@@ -1,5 +1,6 @@
-public class Graph2{
+public class graph_type_4{
     public static void main(String[] args){
+        //Directed unweighted acyclic graph for build dependencies.
         int[][] graph = {
             {0, 1, 1, 0},
             {0, 0, 0, 1},
