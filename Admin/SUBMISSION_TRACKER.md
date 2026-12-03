@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 4
-- **Total submitted assignments:** 61
+- **Total submitted assignments:** 64
 - **Total in-progress assignments:** 7
-- **Total pending assignments:** 104
-- **Overall submission percentage:** 35.5%
+- **Total pending assignments:** 101
+- **Overall submission percentage:** 37.2%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-01 |
 | --- | --- | --- | --- | --- | --- |
@@ -34,7 +34,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Piyush Sharma | piyush-4-10 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Rajan Kumar Yadav | Rajanku890 | Late<br>6/6 files<br>Completed: 2026-12-02 11:49:29+05:30 | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Pragati Rungta | Pragati-Rungta | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
-| Aman Prajapati | alphred-x | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
+| Aman Prajapati | alphred-x | Late<br>6/6 files<br>Completed: 2026-12-03 10:14:57+05:30 | Late<br>8/8 files<br>Completed: 2026-12-03 10:14:57+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:14:57+05:30 | Pending<br>0/4 files |
 | Shamik Shoeb | Shamik-DedSec | Late<br>6/6 files<br>Completed: 2026-12-02 11:47:04+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 11:47:04+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:47:04+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 07:43:54+05:30 |
 | Sumit Shukla | Sumit261codes | Late<br>6/6 files<br>Completed: 2026-12-02 11:47:28+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 11:47:28+05:30 | Pending<br>0/4 files | Pending<br>0/4 files |
 | Sahil Kumar Jha | sahiljha18 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
@@ -59,6 +59,20 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 | Student | Assignment | File | Similarity | Earlier student | Earlier file | Student submitted | Earlier submission |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
+| Aman Prajapati | Assignment-01 | dice_combinations_tabulation.java | 100.0% | Aditi Tewari | dice_combinations_tabulation.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-01 | removing_digits_tabulation.java | 100.0% | Aditi Tewari | removing_digits_tabulation.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-02 | graph_type_1.java | 99.9% | Aditi Tewari | graph_type_1.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-02 | graph_type_2.java | 99.9% | Aditi Tewari | graph_type_2.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-02 | graph_type_3.java | 99.9% | Aditi Tewari | graph_type_3.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-02 | graph_type_4.java | 99.9% | Aditi Tewari | graph_type_4.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-02 | graph_type_5.java | 99.9% | Aditi Tewari | graph_type_5.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-02 | graph_type_6.java | 99.9% | Aditi Tewari | graph_type_6.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-02 | graph_type_7.java | 99.9% | Aditi Tewari | graph_type_7.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-02 | graph_type_8.java | 99.9% | Aditi Tewari | graph_type_8.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
+| Aman Prajapati | Assignment-03 | gfg_connected_components.java | 100.0% | Aditi Tewari | gfg_connected_components.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:25:02+05:30 |
+| Aman Prajapati | Assignment-03 | gfg_dfs_of_graph.java | 100.0% | Aditi Tewari | gfg_dfs_of_graph.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:25:02+05:30 |
+| Aman Prajapati | Assignment-03 | leetcode_number_of_islands.java | 100.0% | Aditi Tewari | leetcode_number_of_islands.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:25:02+05:30 |
+| Aman Prajapati | Assignment-03 | leetcode_number_of_provinces.java | 100.0% | Aditi Tewari | leetcode_number_of_provinces.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:25:02+05:30 |
 | Mohd Atif | Assignment-01 | removing_digits_greedy.java | 94.3% | MUSTEHSAN NAWAZ | removing_digits_greedy.java | 2026-11-30 10:04:47+05:30 | 2026-11-29 21:28:30+05:30 |
 | Saurabh Yadav | Assignment-01 | dice_combinations_tabulation.java | 99.5% | MUSTEHSAN NAWAZ | dice_combinations_tabulation.java | 2026-11-29 23:07:33+05:30 | 2026-11-29 21:28:30+05:30 |
 | Swati Tiwari | Assignment-04 | leetcode_number_of_enclaves_bfs.java | 100.0% | Arnav Yadav | leetcode_number_of_enclaves_bfs.java | 2026-12-03 09:54:32+05:30 | 2026-12-03 09:26:48+05:30 |
