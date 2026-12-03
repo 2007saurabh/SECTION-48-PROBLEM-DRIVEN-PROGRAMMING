@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 4
-- **Total submitted assignments:** 64
-- **Total in-progress assignments:** 7
-- **Total pending assignments:** 101
-- **Overall submission percentage:** 37.2%
+- **Total submitted assignments:** 69
+- **Total in-progress assignments:** 8
+- **Total pending assignments:** 95
+- **Overall submission percentage:** 40.1%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-01 |
 | --- | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Saurabh Yadav | 2007saurabh | In progress<br>5/6 files<br>First file: 2026-11-29 09:48:01+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | In progress<br>2/4 files<br>First file: 2026-12-02 01:23:45+05:30 | Pending<br>0/4 files |
 | Mohd Atif | atif8969 | Late<br>6/6 files<br>Completed: 2026-11-30 10:04:47+05:30 | Late<br>8/8 files<br>Completed: 2026-11-30 10:04:47+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:11:27+05:30 | Pending<br>0/4 files |
 | Harsh Verma | Hack44 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
-| Saad Mohammad | SaadM393 | Late<br>6/6 files<br>Completed: 2026-12-01 22:25:07+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 01:23:45+05:30 | Pending<br>0/4 files |
+| Saad Mohammad | SaadM393 | Late<br>6/6 files<br>Completed: 2026-12-01 22:25:07+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:19:56+05:30 |
 | Abhinav Yadav | Abhinav-03y | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Anuj Singh | udanuj07 | Late<br>6/6 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 21:04:20+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:48:20+05:30 |
 | Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Late<br>8/8 files<br>Completed: 2026-12-02 11:12:40+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 10:50:53+05:30 | In progress<br>1/4 files<br>First file: 2026-12-02 11:12:40+05:30 |
@@ -36,7 +36,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Pragati Rungta | Pragati-Rungta | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Aman Prajapati | alphred-x | Late<br>6/6 files<br>Completed: 2026-12-03 10:14:57+05:30 | Late<br>8/8 files<br>Completed: 2026-12-03 10:14:57+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:14:57+05:30 | Pending<br>0/4 files |
 | Shamik Shoeb | Shamik-DedSec | Late<br>6/6 files<br>Completed: 2026-12-02 11:47:04+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 11:47:04+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:47:04+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 07:43:54+05:30 |
-| Sumit Shukla | Sumit261codes | Late<br>6/6 files<br>Completed: 2026-12-02 11:47:28+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 11:47:28+05:30 | Pending<br>0/4 files | Pending<br>0/4 files |
+| Sumit Shukla | Sumit261codes | Late<br>6/6 files<br>Completed: 2026-12-02 11:47:28+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 11:47:28+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:20:14+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:20:14+05:30 |
 | Sahil Kumar Jha | sahiljha18 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Tanmay Rajput | tanmay132007 | Late<br>6/6 files<br>Completed: 2026-11-29 22:48:37+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 23:11:35+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 23:11:35+05:30 | Pending<br>0/4 files |
 | Shivam Kashyap | kshivam193 | Late<br>6/6 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>8/8 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 21:51:19+05:30 |
@@ -52,7 +52,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Abhishek Singh | abhishe0510 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Shubham Puri | — | Late<br>6/6 files<br>Completed: 2026-12-02 11:09:54+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 11:09:54+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:09:54+05:30 | Pending<br>0/4 files |
 | Lavish | — | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
-| Avishek Chaudhary | Avishekchaudhary01 | In progress<br>1/6 files<br>First file: 2026-12-01 22:27:07+05:30 | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
+| Avishek Chaudhary | Avishekchaudhary01 | In progress<br>3/6 files<br>First file: 2026-12-01 22:27:07+05:30 | In progress<br>5/8 files<br>First file: 2026-12-03 10:19:32+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:19:32+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:19:32+05:30 |
 | Shikhar Katiyar | shikhar-katiyar | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 
 ## Similarity review (manual review only)
