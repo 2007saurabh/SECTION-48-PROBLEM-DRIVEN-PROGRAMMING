@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 4
-- **Total submitted assignments:** 73
-- **Total in-progress assignments:** 9
-- **Total pending assignments:** 90
-- **Overall submission percentage:** 42.4%
+- **Total submitted assignments:** 77
+- **Total in-progress assignments:** 8
+- **Total pending assignments:** 87
+- **Overall submission percentage:** 44.8%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-01 |
 | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Saad Mohammad | SaadM393 | Late<br>6/6 files<br>Completed: 2026-12-01 22:25:07+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:19:56+05:30 |
 | Abhinav Yadav | Abhinav-03y | Late<br>6/6 files<br>Completed: 2026-12-03 12:17:03+05:30 | Late<br>8/8 files<br>Completed: 2026-12-03 12:17:03+05:30 | In progress<br>1/4 files<br>First file: 2026-12-03 12:17:03+05:30 | Pending<br>0/4 files |
 | Anuj Singh | udanuj07 | Late<br>6/6 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 21:04:20+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:48:20+05:30 |
-| Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Late<br>8/8 files<br>Completed: 2026-12-02 11:12:40+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 10:50:53+05:30 | In progress<br>1/4 files<br>First file: 2026-12-02 11:12:40+05:30 |
+| Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Late<br>8/8 files<br>Completed: 2026-12-02 11:12:40+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 10:50:53+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 23:28:46+05:30 |
 | Ranvijay Kumar | ranvijay069 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Arman Alam | Armaan-1i | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Arnav Yadav | arnav381 | Late<br>6/6 files<br>Completed: 2026-12-03 09:26:48+05:30 | Late<br>8/8 files<br>Completed: 2026-12-03 09:26:48+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 09:26:48+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 09:26:48+05:30 |
@@ -41,7 +41,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Tanmay Rajput | tanmay132007 | Late<br>6/6 files<br>Completed: 2026-11-29 22:48:37+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 23:11:35+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 23:11:35+05:30 | Pending<br>0/4 files |
 | Shivam Kashyap | kshivam193 | Late<br>6/6 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>8/8 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 10:08:08+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 21:51:19+05:30 |
 | Arvind Kumar | aarvnd | Late<br>6/6 files<br>Completed: 2026-11-30 12:03:15+05:30 | Late<br>8/8 files<br>Completed: 2026-11-30 12:03:44+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 12:04:50+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:45:56+05:30 |
-| Ram Dixit | ramdixit392-alt | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | In progress<br>1/4 files<br>First file: 2026-12-01 22:23:09+05:30 |
+| Ram Dixit | ramdixit392-alt | In progress<br>5/6 files<br>First file: 2026-12-03 23:28:27+05:30 | Late<br>8/8 files<br>Completed: 2026-12-03 23:28:27+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 23:28:27+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 23:28:27+05:30 |
 | Utkarsh Pandey | utkarshSCSE | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Akshat Chaturvedi | Akshat7132 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Ujjawal Gautam | Ujjawal0019 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
@@ -88,6 +88,8 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Aman Prajapati | Assignment-03 | leetcode_number_of_islands.java | 100.0% | Aditi Tewari | leetcode_number_of_islands.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:25:02+05:30 |
 | Aman Prajapati | Assignment-03 | leetcode_number_of_provinces.java | 100.0% | Aditi Tewari | leetcode_number_of_provinces.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:25:02+05:30 |
 | Mohd Atif | Assignment-01 | removing_digits_greedy.java | 94.3% | MUSTEHSAN NAWAZ | removing_digits_greedy.java | 2026-11-30 10:04:47+05:30 | 2026-11-29 21:28:30+05:30 |
+| Ram Dixit | Assignment-01 | dice_combinations_tabulation.cpp | 95.0% | Avishek Chaudhary | dice_combinations_tabulation.cpp | 2026-12-03 23:28:27+05:30 | 2026-12-03 10:19:32+05:30 |
+| Ram Dixit | Assignment-01 | removing_digits_tabulation.cpp | 95.0% | Sumit Shukla | removing_digits_tabulation.cpp | 2026-12-03 23:28:27+05:30 | 2026-12-02 11:47:28+05:30 |
 | Saurabh Yadav | Assignment-01 | dice_combinations_tabulation.java | 99.5% | MUSTEHSAN NAWAZ | dice_combinations_tabulation.java | 2026-11-29 23:07:33+05:30 | 2026-11-29 21:28:30+05:30 |
 | Swati Tiwari | Assignment-04 | leetcode_number_of_enclaves_bfs.java | 100.0% | Arnav Yadav | leetcode_number_of_enclaves_bfs.java | 2026-12-03 09:54:32+05:30 | 2026-12-03 09:26:48+05:30 |
 | Swati Tiwari | Assignment-04 | leetcode_number_of_enclaves_dfs.java | 100.0% | Arnav Yadav | leetcode_number_of_enclaves_dfs.java | 2026-12-03 09:54:32+05:30 | 2026-12-03 09:26:48+05:30 |
@@ -99,5 +101,6 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Ujjwal Kumar | Assignment-02 | graph_type_6.java | 98.5% | Shivam Kashyap | graph_type_6.java | 2026-12-02 11:12:40+05:30 | 2026-11-30 10:08:08+05:30 |
 | Ujjwal Kumar | Assignment-02 | graph_type_7.java | 98.8% | Shivam Kashyap | graph_type_7.java | 2026-12-02 11:12:40+05:30 | 2026-11-30 10:08:08+05:30 |
 | Ujjwal Kumar | Assignment-02 | graph_type_8.java | 98.8% | Shivam Kashyap | graph_type_8.java | 2026-12-02 11:12:40+05:30 | 2026-11-30 10:08:08+05:30 |
+| Ujjwal Kumar | Assignment-04 | leetcode_number_of_enclaves_bfs.java | 97.3% | Aman Patel | leetcode_number_of_enclaves_bfs.java | 2026-12-03 23:28:46+05:30 | 2026-12-03 07:48:31+05:30 |
 
 File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline. Late submissions count as submitted. Similarity reviews compare the latest source files on `main`, within the same assignment and filename; submission times remain the first-add timestamps. The score weights formatting-preserving whole-file text similarity at 60% and comment-insensitive code-token similarity (including identifiers) at 40%; files need at least 20 tokens and scores of 94% or higher are listed with both submission times. Akshat Bhardwaj and Pragati Rungta are excluded from both sides of comparisons. These are review leads, not findings of misconduct.
