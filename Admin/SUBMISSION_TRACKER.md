@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 4
-- **Total submitted assignments:** 70
-- **Total in-progress assignments:** 8
-- **Total pending assignments:** 94
-- **Overall submission percentage:** 40.7%
+- **Total submitted assignments:** 72
+- **Total in-progress assignments:** 9
+- **Total pending assignments:** 91
+- **Overall submission percentage:** 41.9%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-01 |
 | --- | --- | --- | --- | --- | --- |
@@ -21,7 +21,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Mohd Atif | atif8969 | Late<br>6/6 files<br>Completed: 2026-11-30 10:04:47+05:30 | Late<br>8/8 files<br>Completed: 2026-11-30 10:04:47+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:11:27+05:30 | Pending<br>0/4 files |
 | Harsh Verma | Hack44 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Saad Mohammad | SaadM393 | Late<br>6/6 files<br>Completed: 2026-12-01 22:25:07+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:19:56+05:30 |
-| Abhinav Yadav | Abhinav-03y | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
+| Abhinav Yadav | Abhinav-03y | Late<br>6/6 files<br>Completed: 2026-12-03 12:17:03+05:30 | Late<br>8/8 files<br>Completed: 2026-12-03 12:17:03+05:30 | In progress<br>1/4 files<br>First file: 2026-12-03 12:17:03+05:30 | Pending<br>0/4 files |
 | Anuj Singh | udanuj07 | Late<br>6/6 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 21:04:20+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:48:20+05:30 |
 | Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Late<br>8/8 files<br>Completed: 2026-12-02 11:12:40+05:30 | Late<br>4/4 files<br>Completed: 2026-11-30 10:50:53+05:30 | In progress<br>1/4 files<br>First file: 2026-12-02 11:12:40+05:30 |
 | Ranvijay Kumar | ranvijay069 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
@@ -59,6 +59,20 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 | Student | Assignment | File | Similarity | Earlier student | Earlier file | Student submitted | Earlier submission |
 | --- | --- | --- | ---: | --- | --- | --- | --- |
+| Abhinav Yadav | Assignment-01 | dice_combinations_greedy.java | 94.8% | Aman Prajapati | dice_combinations_greedy.java | 2026-12-03 12:17:03+05:30 | 2026-12-03 10:14:57+05:30 |
+| Abhinav Yadav | Assignment-01 | dice_combinations_memoization.java | 97.4% | Aditi Tewari | dice_combinations_memoization.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-01 | dice_combinations_tabulation.java | 98.0% | Aditi Tewari | dice_combinations_tabulation.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-01 | removing_digits_greedy.java | 97.9% | Aman Prajapati | removing_digits_greedy.java | 2026-12-03 12:17:03+05:30 | 2026-12-03 10:14:57+05:30 |
+| Abhinav Yadav | Assignment-01 | removing_digits_memoization.java | 97.5% | Aditi Tewari | removing_digits_memoization.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-01 | removing_digits_tabulation.java | 98.7% | Aditi Tewari | removing_digits_tabulation.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-02 | graph_type_1.java | 100.0% | Aditi Tewari | graph_type_1.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-02 | graph_type_2.java | 100.0% | Aditi Tewari | graph_type_2.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-02 | graph_type_3.java | 100.0% | Aditi Tewari | graph_type_3.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-02 | graph_type_4.java | 100.0% | Aditi Tewari | graph_type_4.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-02 | graph_type_5.java | 100.0% | Aditi Tewari | graph_type_5.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-02 | graph_type_6.java | 100.0% | Aditi Tewari | graph_type_6.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-02 | graph_type_7.java | 100.0% | Aditi Tewari | graph_type_7.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
+| Abhinav Yadav | Assignment-02 | graph_type_8.java | 100.0% | Aditi Tewari | graph_type_8.java | 2026-12-03 12:17:03+05:30 | 2026-12-02 01:13:59+05:30 |
 | Aman Prajapati | Assignment-01 | dice_combinations_tabulation.java | 100.0% | Aditi Tewari | dice_combinations_tabulation.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
 | Aman Prajapati | Assignment-01 | removing_digits_tabulation.java | 100.0% | Aditi Tewari | removing_digits_tabulation.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
 | Aman Prajapati | Assignment-02 | graph_type_1.java | 99.9% | Aditi Tewari | graph_type_1.java | 2026-12-03 10:14:57+05:30 | 2026-12-02 01:13:59+05:30 |
