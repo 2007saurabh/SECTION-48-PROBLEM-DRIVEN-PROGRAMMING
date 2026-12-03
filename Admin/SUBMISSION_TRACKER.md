@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 43
 - **Total assignments:** 4
-- **Total submitted assignments:** 55
+- **Total submitted assignments:** 56
 - **Total in-progress assignments:** 7
-- **Total pending assignments:** 110
-- **Overall submission percentage:** 32.0%
+- **Total pending assignments:** 109
+- **Overall submission percentage:** 32.6%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-01 |
 | --- | --- | --- | --- | --- | --- |
@@ -30,7 +30,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Prince Kumar | Programmer-Prince-Data | Pending<br>0/6 files | Late<br>8/8 files<br>Completed: 2026-11-29 21:23:04+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 21:46:08+05:30 | Late<br>4/4 files<br>Completed: 2026-12-02 11:48:41+05:30 |
 | Piyush Kumar Gautam | piyush7gautam | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Sanad Shakya | Sanad-shakya | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
-| Aman Patel | OG-SCARCE | Late<br>6/6 files<br>Completed: 2026-11-29 11:03:47+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 11:04:09+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 11:04:31+05:30 | Pending<br>0/4 files |
+| Aman Patel | OG-SCARCE | Late<br>6/6 files<br>Completed: 2026-11-29 11:03:47+05:30 | Late<br>8/8 files<br>Completed: 2026-11-29 11:04:09+05:30 | Late<br>4/4 files<br>Completed: 2026-11-29 11:04:31+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 07:48:31+05:30 |
 | Piyush Sharma | piyush-4-10 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Rajan Kumar Yadav | Rajanku890 | Late<br>6/6 files<br>Completed: 2026-12-02 11:49:29+05:30 | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Pragati Rungta | Pragati-Rungta | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
