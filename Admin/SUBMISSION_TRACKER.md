@@ -2,12 +2,12 @@
 
 Generated automatically from tracked assignment files on `main`. A submission is counted only after its files are merged into this branch.
 
-- **Total students:** 43
+- **Total students:** 44
 - **Total assignments:** 4
 - **Total submitted assignments:** 77
 - **Total in-progress assignments:** 8
-- **Total pending assignments:** 87
-- **Overall submission percentage:** 44.8%
+- **Total pending assignments:** 91
+- **Overall submission percentage:** 43.8%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-01 |
 | --- | --- | --- | --- | --- | --- |
@@ -54,6 +54,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Lavish | — | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Avishek Chaudhary | Avishekchaudhary01 | In progress<br>3/6 files<br>First file: 2026-12-01 22:27:07+05:30 | In progress<br>5/8 files<br>First file: 2026-12-03 10:19:32+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:19:32+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 10:19:32+05:30 |
 | Shikhar Katiyar | shikhar-katiyar | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
+| Abhishek Patel | Abhishekpt06 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 
 ## Similarity review (manual review only)
 
