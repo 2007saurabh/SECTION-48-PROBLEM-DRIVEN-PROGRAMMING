@@ -8,8 +8,7 @@ public class gfg_connected_components {
             adjacency.add(new ArrayList<>());
         }
         for (ArrayList<Integer> edge : edges) {
-            int first = edge.get(0);
-            int second = edge.get(1);
+           te int second = edge.get(1);
             adjacency.get(first).add(second);
             adjacency.get(second).add(first);
         }
