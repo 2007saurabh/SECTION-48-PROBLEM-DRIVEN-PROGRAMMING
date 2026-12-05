@@ -1,6 +1,6 @@
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
@@ -8,34 +8,22 @@ from Admin.scripts import update_tracker
 
 
 class TrackerTests(unittest.TestCase):
-    def test_similarity_uses_current_source_contents_after_a_file_is_edited(self):
-        earlier = datetime(2026, 1, 1, tzinfo=timezone.utc)
-        later = datetime(2026, 1, 2, tzinfo=timezone.utc)
-        current_code = "\n".join(
-            f"int item{index} = source{index} + offset{index};"
-            for index in range(25)
-        )
+    def test_tracker_marks_submissions_late_after_midnight(self):
+        earlier = datetime(2026, 12, 5, 18, 29, 59, tzinfo=timezone.utc)
+        later = datetime(2026, 12, 5, 18, 30, tzinfo=timezone.utc)
         earlier_path = "Students/earlier-student/Assignment-01/main.java"
         later_path = "Students/later-student/Assignment-01/main.java"
-        old_later_code = "\n".join(
-            f"long result{index} = input{index} * scale{index};"
-            for index in range(25)
-        )
 
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             for path in (earlier_path, later_path):
                 file_path = root / path
                 file_path.parent.mkdir(parents=True, exist_ok=True)
-                file_path.write_text(current_code, encoding="utf-8")
+                file_path.write_text("class Main {}", encoding="utf-8")
 
             def git_output(*args):
                 if args[0] == "ls-files":
                     return (args[-1] + "main.java\0").encode()
-                if args[0] == "show":
-                    return (
-                        current_code if args[1].endswith(earlier_path) else old_later_code
-                    ).encode()
                 self.fail(f"Unexpected git command: {args}")
 
             with (
@@ -63,8 +51,8 @@ class TrackerTests(unittest.TestCase):
                         {
                             "assignment_id": "Assignment-01",
                             "assignment_title": "Test assignment",
-                            "deadline": "",
-                            "due_date": None,
+                            "deadline": "2026-12-05",
+                            "due_date": date(2026, 12, 5),
                             "required_files": 1,
                         }
                     ],
@@ -81,9 +69,17 @@ class TrackerTests(unittest.TestCase):
             ):
                 report = update_tracker.generate()
 
-        self.assertIn("| Later Student | Assignment-01 | main.java | 100.0% |", report)
-        self.assertIn("latest source files on `main`", report)
-        self.assertIn("94% or higher", report)
+        self.assertNotIn("Similarity", report)
+        self.assertNotIn("review", report)
+        self.assertIn("| Student Name | GitHub Username |", report)
+        self.assertIn(
+            "| Earlier Student | earlier | Submitted<br>1/1 files<br>Completed: 2026-12-05 18:29:59+00:00 |",
+            report,
+        )
+        self.assertIn(
+            "| Later Student | later | Late<br>1/1 files<br>Completed: 2026-12-05 18:30:00+00:00 |",
+            report,
+        )
 
 
 if __name__ == "__main__":

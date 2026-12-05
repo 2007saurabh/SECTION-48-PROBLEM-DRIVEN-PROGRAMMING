@@ -1,0 +1,43 @@
+    class Solution {
+        void dfs(int node, ArrayList<ArrayList<Integer>> adj, boolean[] visited,
+                 ArrayList<Integer> current) {
+            visited[node] = true;
+            current.add(node);
+
+            for (int p : adj.get(node)) {
+                if (!visited[p]) {
+                    dfs(p, adj, visited, current);
+                }
+            }
+        }
+
+        public ArrayList<ArrayList<Integer>> getComponents(int V, int[][] edges) {
+            // code here
+            ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
+
+            for (int i = 0; i < V; i++) {
+                adj.add(new ArrayList<>());
+            }
+
+            for (int[] edge : edges) {
+                int u = edge[0];
+                int v = edge[1];
+
+                adj.get(u).add(v);
+                adj.get(v).add(u);
+            }
+
+            boolean[] visited = new boolean[V];
+            ArrayList<ArrayList<Integer>> finalList = new ArrayList<>();
+
+            for (int i = 0; i < V; i++) {
+                if (!visited[i]) {
+                    ArrayList<Integer> current = new ArrayList<>();
+                    dfs(i, adj, visited, current);
+                    finalList.add(current);
+                }
+            }
+
+            return finalList;
+        }
+    }
