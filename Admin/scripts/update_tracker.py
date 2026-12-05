@@ -5,8 +5,9 @@ import csv
 import html
 import re
 import subprocess
-from datetime import date, datetime, timezone
+from datetime import date, datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[2]
 ADMIN = ROOT / "Admin"
@@ -14,6 +15,7 @@ STUDENT_FIELDS = ("student_name", "github_username", "folder")
 ASSIGNMENT_FIELDS = ("assignment_id", "assignment_title", "deadline", "required_files")
 SAFE_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9-]*\Z")
 SAFE_FOLDER = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
+DEADLINE_TIMEZONE = ZoneInfo("Asia/Kolkata")
 FILE_HISTORY = {}
 
 
@@ -183,7 +185,7 @@ def generate():
                 completed_at = sorted(file_timestamps)[required_files - 1]
                 late = (
                     bool(assignment["due_date"])
-                    and completed_at.astimezone(timezone.utc).date()
+                    and completed_at.astimezone(DEADLINE_TIMEZONE).date()
                     > assignment["due_date"]
                 )
                 status = "Late" if late else "Submitted"
@@ -237,7 +239,7 @@ def generate():
     lines.extend(
         [
             "",
-            "File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline. Late submissions count as submitted.",
+            "File counts include non-empty regular files currently on `main`; `.gitkeep` files are excluded. The exact timestamp is the first-parent `main` commit committer time, including its timezone offset. Complete assignments show when the required file count was reached; partial assignments show their first-file time. **Late** means the required file count was reached after the configured deadline, using Asia/Kolkata time. Late submissions count as submitted.",
             "",
         ]
     )

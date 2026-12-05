@@ -1,6 +1,6 @@
 import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 from unittest.mock import patch
 
@@ -8,9 +8,9 @@ from Admin.scripts import update_tracker
 
 
 class TrackerTests(unittest.TestCase):
-    def test_tracker_excludes_similarity_review(self):
-        earlier = datetime(2026, 1, 1, tzinfo=timezone.utc)
-        later = datetime(2026, 1, 2, tzinfo=timezone.utc)
+    def test_tracker_marks_submissions_late_after_midnight(self):
+        earlier = datetime(2026, 12, 5, 18, 29, 59, tzinfo=timezone.utc)
+        later = datetime(2026, 12, 5, 18, 30, tzinfo=timezone.utc)
         earlier_path = "Students/earlier-student/Assignment-01/main.java"
         later_path = "Students/later-student/Assignment-01/main.java"
 
@@ -51,8 +51,8 @@ class TrackerTests(unittest.TestCase):
                         {
                             "assignment_id": "Assignment-01",
                             "assignment_title": "Test assignment",
-                            "deadline": "",
-                            "due_date": None,
+                            "deadline": "2026-12-05",
+                            "due_date": date(2026, 12, 5),
                             "required_files": 1,
                         }
                     ],
@@ -72,6 +72,14 @@ class TrackerTests(unittest.TestCase):
         self.assertNotIn("Similarity", report)
         self.assertNotIn("review", report)
         self.assertIn("| Student Name | GitHub Username |", report)
+        self.assertIn(
+            "| Earlier Student | earlier | Submitted<br>1/1 files<br>Completed: 2026-12-05 18:29:59+00:00 |",
+            report,
+        )
+        self.assertIn(
+            "| Later Student | later | Late<br>1/1 files<br>Completed: 2026-12-05 18:30:00+00:00 |",
+            report,
+        )
 
 
 if __name__ == "__main__":
