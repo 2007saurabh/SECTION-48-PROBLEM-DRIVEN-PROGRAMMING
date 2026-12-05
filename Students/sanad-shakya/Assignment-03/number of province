@@ -1,0 +1,22 @@
+class Solution {
+    public int fun(int[][] Connected) {
+        int n = Connected.length;
+        int[] vis = new int[n];
+        int provinces = 0;
+        for (int i = 0; i < n; i++) {
+            if (vis[i] == 0) {
+                dfs(i, Connected, vis);
+                provinces++;
+            }
+        }
+        return provinces;
+    }
+    public void dfs(int start, int[][] Connected, int[] vis) {
+        vis[start] = 1;
+        for (int i = 0; i < Connected.length; i++) {
+            if (Connected[start][i] == 1 && vis[i] == 0) {
+                dfs(i, Connected, vis);
+            }
+        }
+    }
+}
