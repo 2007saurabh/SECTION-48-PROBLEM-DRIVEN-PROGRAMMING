@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 44
 - **Total assignments:** 4
-- **Total submitted assignments:** 96
+- **Total submitted assignments:** 97
 - **Total in-progress assignments:** 8
-- **Total pending assignments:** 72
-- **Overall submission percentage:** 54.5%
+- **Total pending assignments:** 71
+- **Overall submission percentage:** 55.1%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-12-05 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-12-05 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-12-05 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-05 |
 | --- | --- | --- | --- | --- | --- |
@@ -23,7 +23,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Saad Mohammad | SaadM393 | Submitted<br>6/6 files<br>Completed: 2026-12-01 22:25:07+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-02 01:23:45+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 10:19:56+05:30 |
 | Abhinav Yadav | Abhinav-03y | Submitted<br>6/6 files<br>Completed: 2026-12-03 12:17:03+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-03 12:17:03+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-05 08:07:06+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-05 08:07:06+05:30 |
 | Anuj Singh | udanuj07 | Submitted<br>6/6 files<br>Completed: 2026-12-02 01:23:45+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-02 01:23:45+05:30 | Submitted<br>4/4 files<br>Completed: 2026-11-30 21:04:20+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-02 11:48:20+05:30 |
-| Ujjwal Kumar | Ujjwal-kumar-85 | Pending<br>0/6 files | Submitted<br>8/8 files<br>Completed: 2026-12-02 11:12:40+05:30 | Submitted<br>4/4 files<br>Completed: 2026-11-30 10:50:53+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 23:28:46+05:30 |
+| Ujjwal Kumar | Ujjwal-kumar-85 | Submitted<br>6/6 files<br>Completed: 2026-12-05 17:01:49+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-02 11:12:40+05:30 | Submitted<br>4/4 files<br>Completed: 2026-11-30 10:50:53+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 23:28:46+05:30 |
 | Ranvijay Kumar | ranvijay069 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Arman Alam | Armaan-1i | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Arnav Yadav | arnav381 | Submitted<br>6/6 files<br>Completed: 2026-12-03 09:26:48+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-03 09:26:48+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 09:26:48+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 09:26:48+05:30 |
