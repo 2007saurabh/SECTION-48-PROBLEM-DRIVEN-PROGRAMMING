@@ -1,47 +1,46 @@
 import java.util.*;
 
+// Undirected, unweighted, acyclic graph (forest/tree)
+// Vertices are numbered 0 .. vertexCount - 1.
 class graph_type_8 {
+    private static final boolean DIRECTED = false;
+
+    private static List<List<Integer>> buildGraph(Scanner in, int vertexCount, int edgeCount) {
+        List<List<Integer>> graph = new ArrayList<>(Collections.nCopies(vertexCount, null));
+        for (int v = 0; v < vertexCount; v++) {
+            graph.set(v, new ArrayList<>());
+        }
+        for (int e = 1; e <= edgeCount; e++) {
+            System.out.print("Edge " + e + " (from to): ");
+            int from = in.nextInt();
+            int to = in.nextInt();
+            graph.get(from).add(to);
+            if (!DIRECTED) {
+                graph.get(to).add(from);
+            }
+        }
+        return graph;
+    }
+
+    private static void show(List<List<Integer>> graph) {
+        System.out.println("Adjacency List:");
+        int v = 0;
+        for (List<Integer> neighbours : graph) {
+            StringBuilder line = new StringBuilder(v++ + " -> ");
+            for (int n : neighbours) {
+                line.append(n).append(' ');
+            }
+            System.out.println(line);
+        }
+    }
 
     public static void main(String[] args) {
-
-        Scanner sc = new Scanner(System.in);
-
-        // Undirected, unweighted, acyclic graph
-        // Vertices are numbered from 0 to vertices - 1.
-        // Enter edges according to the required cycle property.
-
-        System.out.print("Enter number of vertices: ");
-        int vertices = sc.nextInt();
-
-        System.out.print("Enter number of edges: ");
-        int edges = sc.nextInt();
-
-        ArrayList<ArrayList<Integer>> adj = new ArrayList<>();
-
-        for (int i = 0; i < vertices; i++) {
-            adj.add(new ArrayList<>());
+        try (Scanner in = new Scanner(System.in)) {
+            System.out.print("Vertices: ");
+            int vertexCount = in.nextInt();
+            System.out.print("Edges: ");
+            int edgeCount = in.nextInt();
+            show(buildGraph(in, vertexCount, edgeCount));
         }
-
-        for (int i = 0; i < edges; i++) {
-            System.out.print("Enter source vertex: ");
-            int u = sc.nextInt();
-
-            System.out.print("Enter destination vertex: ");
-            int v = sc.nextInt();
-
-            adj.get(u).add(v);
-            adj.get(v).add(u);
-        }
-
-        System.out.println("Adjacency List:");
-        for (int i = 0; i < vertices; i++) {
-            System.out.print(i + " -> ");
-            for (int neighbour : adj.get(i)) {
-                System.out.print(neighbour + " ");
-            }
-            System.out.println();
-        }
-
-        sc.close();
     }
 }

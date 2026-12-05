@@ -4,9 +4,9 @@ This folder contains repository management resources:
 
 - `config/students.csv` — student names, GitHub usernames, and folder mappings.
 - `config/assignments.csv` — assignment IDs, titles, deadlines, and required file counts.
-- `scripts/` — submission validation, source similarity checks, and tracker generation.
+- `scripts/` — submission validation and tracker generation.
 - `SUBMISSION_TRACKER.md` — generated submission status report.
 
-The tracker workflow runs after assignment files are merged into `main` and refreshes the report here. It compares each source file's original merged version with earlier submissions for the same assignment and filename. Its score weights formatting-preserving whole-file text similarity at 60% and comment-insensitive code-token similarity (including identifiers) at 40%. Matches at or above 90% (with at least 20 tokens) appear in a separate review table with both students' submission times. Akshat Bhardwaj and Pragati Rungta are excluded from both sides of all comparisons. Similarity is not proof of misconduct; no student is automatically labeled a cheater.
+The tracker workflow runs after assignment files are merged into `main` and refreshes the report here. All current assignment deadlines are December 5, 2026; submissions completed after midnight at the start of December 6 (Asia/Kolkata) are marked **Late**. Similarity review is disabled; the tracker reports submission status only.
 
 The GitHub Actions workflows remain in the root `.github/workflows/` directory, as required by GitHub. They run the scripts in `Admin/scripts/` and update the tracker here.
