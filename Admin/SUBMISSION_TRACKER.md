@@ -4,10 +4,10 @@ Generated automatically from tracked assignment files on `main`. A submission is
 
 - **Total students:** 44
 - **Total assignments:** 4
-- **Total submitted assignments:** 84
+- **Total submitted assignments:** 88
 - **Total in-progress assignments:** 6
-- **Total pending assignments:** 86
-- **Overall submission percentage:** 47.7%
+- **Total pending assignments:** 82
+- **Overall submission percentage:** 50.0%
 
 | Student Name | GitHub Username | Assignment-01<br>CSES Dice Combinations and Removing Digits - 6 implementations<br>Required files: 6<br>Due: 2026-11-17 | Assignment-02<br>8 graph type examples<br>Required files: 8<br>Due: 2026-11-21 | Assignment-03<br>Island and connected-component traversals<br>Required files: 4<br>Due: 2026-11-28 | Assignment-04<br>BFS and DFS grid traversals<br>Required files: 4<br>Due: 2026-12-01 |
 | --- | --- | --- | --- | --- | --- |
@@ -44,7 +44,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Ram Dixit | ramdixit392-alt | Late<br>6/6 files<br>Completed: 2026-12-05 10:35:27+05:30 | Late<br>8/8 files<br>Completed: 2026-12-03 23:28:27+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 23:28:27+05:30 | Late<br>4/4 files<br>Completed: 2026-12-03 23:28:27+05:30 |
 | Utkarsh Pandey | utkarshSCSE | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Akshat Chaturvedi | Akshat7132 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
-| Ujjawal Gautam | Ujjawal0019 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
+| Ujjawal Gautam | Ujjawal0019 | Late<br>6/6 files<br>Completed: 2026-12-05 15:38:37+05:30 | Late<br>8/8 files<br>Completed: 2026-12-05 15:38:37+05:30 | Late<br>4/4 files<br>Completed: 2026-12-05 15:38:37+05:30 | Late<br>4/4 files<br>Completed: 2026-12-05 15:38:37+05:30 |
 | Kishan Pandey | kishanpandey5253 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Parth Choudhary | parthchoudhary470-code | Late<br>6/6 files<br>Completed: 2026-12-03 18:47:18+05:30 | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Anushka Jain | Anushka4n6 | Late<br>6/6 files<br>Completed: 2026-12-03 11:42:42+05:30 | Late<br>8/8 files<br>Completed: 2026-12-04 13:11:27+05:30 | Late<br>4/4 files<br>Completed: 2026-12-04 12:28:49+05:30 | Late<br>4/4 files<br>Completed: 2026-12-04 12:36:47+05:30 |
@@ -110,6 +110,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Saurabh Yadav | Assignment-01 | dice_combinations_tabulation.java | 99.5% | MUSTEHSAN NAWAZ | dice_combinations_tabulation.java | 2026-11-29 23:07:33+05:30 | 2026-11-29 21:28:30+05:30 |
 | Swati Tiwari | Assignment-04 | leetcode_number_of_enclaves_bfs.java | 100.0% | Arnav Yadav | leetcode_number_of_enclaves_bfs.java | 2026-12-03 09:54:32+05:30 | 2026-12-03 09:26:48+05:30 |
 | Swati Tiwari | Assignment-04 | leetcode_number_of_enclaves_dfs.java | 100.0% | Arnav Yadav | leetcode_number_of_enclaves_dfs.java | 2026-12-03 09:54:32+05:30 | 2026-12-03 09:26:48+05:30 |
+| Ujjawal Gautam | Assignment-04 | leetcode_number_of_enclaves_bfs.java | 100.0% | Aman Patel | leetcode_number_of_enclaves_bfs.java | 2026-12-05 15:38:37+05:30 | 2026-12-03 07:48:31+05:30 |
 | Ujjwal Kumar | Assignment-02 | graph_type_1.java | 95.4% | Shivam Kashyap | graph_type_1.java | 2026-12-02 11:12:40+05:30 | 2026-11-30 10:08:08+05:30 |
 | Ujjwal Kumar | Assignment-02 | graph_type_2.java | 96.7% | Shivam Kashyap | graph_type_2.java | 2026-12-02 11:12:40+05:30 | 2026-11-30 10:08:08+05:30 |
 | Ujjwal Kumar | Assignment-02 | graph_type_3.java | 98.7% | Shivam Kashyap | graph_type_3.java | 2026-12-02 11:12:40+05:30 | 2026-11-30 10:08:08+05:30 |
