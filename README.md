@@ -40,7 +40,7 @@ The repository is organized into three main folders: [`Students/`](Students/) fo
 
 ### Register students
 
-Edit [`Admin/config/students.csv`](Admin/config/students.csv). It contains 44 student entries with unique folder names: 41 fully registered students, 2 named students awaiting verified GitHub usernames, and 1 empty reserved slot. Fill in each student's name and verified username, keeping usernames and folders unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. This repository is currently public, so do not store sensitive information here.
+Edit [`Admin/config/students.csv`](Admin/config/students.csv). It contains 44 student entries with unique folder names: 42 fully registered students and 2 named students awaiting verified GitHub usernames. Fill in each student's name and verified username, keeping usernames and folders unique. Add another row and create its matching `Students/<folder>/` directory when registering more students. This repository is currently public, so do not store sensitive information here.
 
 The registered GitHub username must match the pull request author's GitHub account. Folder names are not usernames and can be changed to your preferred naming convention, provided the CSV and directory agree.
 
