@@ -1,38 +1,37 @@
-class leetcode_number_of_islands {
-public:
-    int numIslands(vector<vector<char>>& grid) {
-        if (grid.empty()) return 0;
 
-        const int rows = static_cast<int>(grid.size());
-        const int cols = static_cast<int>(grid[0].size());
-        int count = 0;
-
-        for (int r = 0; r < rows; ++r) {
-            for (int c = 0; c < cols; ++c) {
-                if (grid[r][c] != '1') continue;
-                markVisited(grid, r, c);
-                ++count;
-            }
+ void dfs(vector<vector<char>>& grid, int i, int j) {
+        int n = grid.size();
+        int m = grid[0].size();
+        grid[i][j] = '0';
+        if (j - 1 >= 0 && grid[i][j-1] == '1') {
+            dfs(grid,i,j-1);
         }
-
-        return count;
+        if (j + 1 < m && grid[i][j + 1] == '1') {
+            dfs(grid,i,j + 1);
+        }
+        if (i - 1 >= 0 && grid[i - 1][j] == '1') {
+            dfs(grid,i - 1,j);
+        }
+        if (i + 1 < n && grid[i + 1][j] == '1') {
+            dfs(grid,i + 1,j);
+        }
     }
 
-private:
-    void markVisited(vector<vector<char>>& grid, int r, int c) {
-        const int rows = static_cast<int>(grid.size());
-        const int cols = static_cast<int>(grid[0].size());
-
-        bool outOfBounds = (r < 0 || c < 0 || r >= rows || c >= cols);
-        if (outOfBounds || grid[r][c] != '1') {
-            return;
+class Solution {
+public:
+    int numIslands(vector<vector<char>>& grid) {
+        if (grid.empty() || grid[0].empty()) return 0;
+         int n = grid.size();
+        int m = grid[0].size();
+        int count = 0;
+        for (int i = 0; i <n; i++) {
+            for (int j = 0; j < m; j++) {
+                if (grid[i][j] == '1') {
+                 count++;
+                    dfs(grid,i,j);
+                }
+            }
         }
-
-        grid[r][c] = '0';
-
-        constexpr int dirs[4][2] = {{1, 0}, {-1, 0}, {0, 1}, {0, -1}};
-        for (const auto& d : dirs) {
-            markVisited(grid, r + d[0], c + d[1]);
-        }
+     return count;
     }
 };
