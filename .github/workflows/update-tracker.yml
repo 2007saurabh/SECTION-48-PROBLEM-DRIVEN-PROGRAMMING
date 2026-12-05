@@ -7,7 +7,6 @@ on:
       - "Students/**"
       - "Admin/config/students.csv"
       - "Admin/config/assignments.csv"
-      - "Admin/scripts/similarity.py"
       - "Admin/scripts/update_tracker.py"
   schedule:
     - cron: "0 * * * *"
