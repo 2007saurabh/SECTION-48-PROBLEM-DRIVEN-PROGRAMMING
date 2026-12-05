@@ -29,7 +29,7 @@ Generated automatically from tracked assignment files on `main`. A submission is
 | Arnav Yadav | arnav381 | Submitted<br>6/6 files<br>Completed: 2026-12-03 09:26:48+05:30 | Submitted<br>8/8 files<br>Completed: 2026-12-03 09:26:48+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 09:26:48+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 09:26:48+05:30 |
 | Prince Kumar | Programmer-Prince-Data | Pending<br>0/6 files | Submitted<br>8/8 files<br>Completed: 2026-11-29 21:23:04+05:30 | Submitted<br>4/4 files<br>Completed: 2026-11-29 21:46:08+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-02 11:48:41+05:30 |
 | Piyush Kumar Gautam | piyush7gautam | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
-| Sanad Shakya | Sanad-shakya | Submitted<br>6/6 files<br>Completed: 2026-12-05 16:58:20+05:30 | Pending<br>0/8 files | In progress<br>3/4 files<br>First file: 2026-12-05 16:58:20+05:30 | Pending<br>0/4 files |
+| Sanad Shakya | Sanad-shakya | Submitted<br>7/6 files<br>Completed: 2026-12-05 16:58:20+05:30 | Pending<br>0/8 files | In progress<br>3/4 files<br>First file: 2026-12-05 16:58:20+05:30 | Pending<br>0/4 files |
 | Aman Patel | OG-SCARCE | Submitted<br>6/6 files<br>Completed: 2026-11-29 11:03:47+05:30 | Submitted<br>8/8 files<br>Completed: 2026-11-29 11:04:09+05:30 | Submitted<br>4/4 files<br>Completed: 2026-11-29 11:04:31+05:30 | Submitted<br>4/4 files<br>Completed: 2026-12-03 07:48:31+05:30 |
 | Piyush Sharma | piyush-4-10 | Pending<br>0/6 files | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
 | Rajan Kumar Yadav | Rajanku890 | Submitted<br>6/6 files<br>Completed: 2026-12-02 11:49:29+05:30 | Pending<br>0/8 files | Pending<br>0/4 files | Pending<br>0/4 files |
